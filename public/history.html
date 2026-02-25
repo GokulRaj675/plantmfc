@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant MFC - History</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-page">
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">🌱 Plant MFC</div>
+                <button class="sidebar-toggle">☰</button>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item" data-page="dashboard">📊 Dashboard</a>
+                <a href="#" class="nav-item active" data-page="history">📈 History</a>
+                <a href="#" class="nav-item" data-page="settings">⚙️ Settings</a>
+            </nav>
+            <div class="sidebar-footer">
+                <!-- Logout moved to Settings page -->
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="header-left">
+                    <h1>History</h1>
+                    <p>View all the sensor data logs</p>
+                </div>
+                <div class="header-right">
+                    <div class="user-info">
+                        <span>Plant ID: <strong id="plantIdDisplay">-</strong></span>
+                    </div>
+                    <div class="status-indicator" id="statusIndicator">
+                        <span class="status-dot"></span>
+                        <span class="status-text">Connected</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- History Content -->
+            <div class="dashboard-content">
+                <!-- Data Table -->
+                <div class="data-table-section" id="historySection">
+                    <h2>📜 Data History</h2>
+                    <div class="data-table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Timestamp</th>
+                                    <th>Moisture (%)</th>
+                                    <th>Voltage (V)</th>
+                                    <th>Current (mA)</th>
+                                    <th>Power (mW)</th>
+                                    <th>Converter V (V)</th>
+                                    <th>Converter I (mA)</th>
+                                </tr>
+                            </thead>
+                            <tbody id="dataTableBody">
+                                <tr><td colspan="7" class="text-center">Loading data...</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

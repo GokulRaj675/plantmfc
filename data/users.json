@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": "plant001",
+      "password": "password123"
+    },
+    {
+      "id": "plant002",
+      "password": "admin123"
+    }
+  ]
+}

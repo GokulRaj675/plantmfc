@@ -1,0 +1,4395 @@
+{
+  "current_values": {
+    "moisture": 75.21369590479235,
+    "output_voltage": 0.27689624963663145,
+    "output_current": 0.33958913966013515,
+    "duty_cycle": 1,
+    "converter_voltage": 4.914229553443403,
+    "converter_current": 0.10309276756011507
+  },
+  "history": [
+    {
+      "timestamp": "2026-02-25T17:25:24.356Z",
+      "moisture": 63.83607609234406,
+      "output_voltage": 0.454104498736864,
+      "output_current": 0.14565196024724694,
+      "duty_cycle": 0.5,
+      "converter_voltage": 4.959500216213584,
+      "converter_current": 0.09177092234124067
+    },
+    {
+      "timestamp": "2026-02-25T17:25:26.351Z",
+      "moisture": 66.25128762432209,
+      "output_voltage": 0.4547285267698152,
+      "output_current": 0.14180635849709405,
+      "duty_cycle": 0.5,
+      "converter_voltage": 4.962457028231468,
+      "converter_current": 0.09320926117190487
+    },
+    {
+      "timestamp": "2026-02-25T17:25:28.354Z",
+      "moisture": 67.3731426922985,
+      "output_voltage": 0.4176275808073487,
+      "output_current": 0.13907634605506092,
+      "duty_cycle": 0.5,
+      "converter_voltage": 4.919856436030601,
+      "converter_current": 0.08199538621250525
+    },
+    {
+      "timestamp": "2026-02-25T17:25:30.344Z",
+      "moisture": 67.4223485515534,
+      "output_voltage": 0.42510144530252714,
+      "output_current": 0.12498962957907257,
+      "duty_cycle": 0.5,
+      "converter_voltage": 4.975955719312756,
+      "converter_current": 0.09592229026579502
+    },
+    {
+      "timestamp": "2026-02-25T17:25:32.351Z",
+      "moisture": 68.66757610121374,
+      "output_voltage": 0.4222317223892581,
+      "output_current": 0.11449910213701324,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.045290077765152,
+      "converter_current": 0.10825146849268785
+    },
+    {
+      "timestamp": "2026-02-25T17:25:34.355Z",
+      "moisture": 68.41817485399406,
+      "output_voltage": 0.4442905685604502,
+      "output_current": 0.10534480384975743,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.034573299167717,
+      "converter_current": 0.11140074452960498
+    },
+    {
+      "timestamp": "2026-02-25T17:25:36.352Z",
+      "moisture": 67.52415608065827,
+      "output_voltage": 0.4345895154979284,
+      "output_current": 0.08501475109635742,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.061372822364572,
+      "converter_current": 0.11985947356132313
+    },
+    {
+      "timestamp": "2026-02-25T17:25:38.350Z",
+      "moisture": 66.7856785892666,
+      "output_voltage": 0.44421292431540205,
+      "output_current": 0.06111054540193113,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.9300140793747325,
+      "converter_current": 0.13092166882848763
+    },
+    {
+      "timestamp": "2026-02-25T17:25:40.352Z",
+      "moisture": 69.10245513723218,
+      "output_voltage": 0.4298263830966421,
+      "output_current": 0.07228851485945165,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.034110147666737,
+      "converter_current": 0.11840937488143795
+    },
+    {
+      "timestamp": "2026-02-25T17:25:42.350Z",
+      "moisture": 70.2745995561984,
+      "output_voltage": 0.40501802289190725,
+      "output_current": 0.05719721370261617,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.908917319185343,
+      "converter_current": 0.12861004798363673
+    },
+    {
+      "timestamp": "2026-02-25T17:25:44.346Z",
+      "moisture": 71.07762400252759,
+      "output_voltage": 0.3644610603938364,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.036609356189973,
+      "converter_current": 0.120407447170686
+    },
+    {
+      "timestamp": "2026-02-25T17:25:46.354Z",
+      "moisture": 68.7062785847045,
+      "output_voltage": 0.3748781122977714,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.950154587605621,
+      "converter_current": 0.13307573013955445
+    },
+    {
+      "timestamp": "2026-02-25T17:25:48.344Z",
+      "moisture": 69.92883605372246,
+      "output_voltage": 0.35798302105470264,
+      "output_current": 0.06780041570352939,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.089273822107327,
+      "converter_current": 0.1268987764382388
+    },
+    {
+      "timestamp": "2026-02-25T17:25:50.351Z",
+      "moisture": 70.11984175388038,
+      "output_voltage": 0.3090238582306375,
+      "output_current": 0.05144596603231301,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.072750877213156,
+      "converter_current": 0.11434240437956109
+    },
+    {
+      "timestamp": "2026-02-25T17:25:52.351Z",
+      "moisture": 72.1596850340062,
+      "output_voltage": 0.30380919752504365,
+      "output_current": 0.07548213140050775,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.047153549448253,
+      "converter_current": 0.10606238757280252
+    },
+    {
+      "timestamp": "2026-02-25T17:25:55.201Z",
+      "moisture": 72.86428830617976,
+      "output_voltage": 0.2602875495254856,
+      "output_current": 0.05928455487745485,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0542385571552035,
+      "converter_current": 0.1073279839108004
+    },
+    {
+      "timestamp": "2026-02-25T17:25:57.191Z",
+      "moisture": 73.71316805708227,
+      "output_voltage": 0.2903970495108773,
+      "output_current": 0.07799001068853303,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.040133944298596,
+      "converter_current": 0.10367859195401956
+    },
+    {
+      "timestamp": "2026-02-25T17:25:59.196Z",
+      "moisture": 72.83493623491466,
+      "output_voltage": 0.27090805314036936,
+      "output_current": 0.0768860873885061,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.047381080026184,
+      "converter_current": 0.09786506675500405
+    },
+    {
+      "timestamp": "2026-02-25T17:26:01.199Z",
+      "moisture": 74.95457164897009,
+      "output_voltage": 0.2995474939236557,
+      "output_current": 0.09199342050277083,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.031432143990222,
+      "converter_current": 0.08615905715664969
+    },
+    {
+      "timestamp": "2026-02-25T17:26:03.195Z",
+      "moisture": 76.54539243580327,
+      "output_voltage": 0.2618341190794644,
+      "output_current": 0.06923464915159766,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0745264004368265,
+      "converter_current": 0.09327018122748082
+    },
+    {
+      "timestamp": "2026-02-25T17:26:05.198Z",
+      "moisture": 78.88731947462362,
+      "output_voltage": 0.273510190227545,
+      "output_current": 0.06785591071354183,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.917230294933934,
+      "converter_current": 0.10718200758121654
+    },
+    {
+      "timestamp": "2026-02-25T17:26:07.196Z",
+      "moisture": 78.77759006831461,
+      "output_voltage": 0.28624689425570066,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.011589364843645,
+      "converter_current": 0.11634973138365513
+    },
+    {
+      "timestamp": "2026-02-25T17:26:09.207Z",
+      "moisture": 80.74143832664348,
+      "output_voltage": 0.25437975991093353,
+      "output_current": 0.061491182078577414,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.999032113932724,
+      "converter_current": 0.13024922888358306
+    },
+    {
+      "timestamp": "2026-02-25T17:26:11.203Z",
+      "moisture": 82.72734136891066,
+      "output_voltage": 0.2140825264056264,
+      "output_current": 0.08285177052836701,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.91355938658247,
+      "converter_current": 0.12307734081326813
+    },
+    {
+      "timestamp": "2026-02-25T17:26:13.195Z",
+      "moisture": 83.16172200281906,
+      "output_voltage": 0.26139947313819034,
+      "output_current": 0.0777743848381411,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.035509805597689,
+      "converter_current": 0.13716737172339097
+    },
+    {
+      "timestamp": "2026-02-25T17:26:15.196Z",
+      "moisture": 81.72492425712139,
+      "output_voltage": 0.2969419979622764,
+      "output_current": 0.06034120516031245,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.090461608141022,
+      "converter_current": 0.13391272943829707
+    },
+    {
+      "timestamp": "2026-02-25T17:26:17.199Z",
+      "moisture": 81.90707731498503,
+      "output_voltage": 0.29834841048454125,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.918642917927292,
+      "converter_current": 0.13011060689342477
+    },
+    {
+      "timestamp": "2026-02-25T17:26:19.197Z",
+      "moisture": 81.65050746976125,
+      "output_voltage": 0.31515402978107876,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.983579133495815,
+      "converter_current": 0.12828304325600412
+    },
+    {
+      "timestamp": "2026-02-25T17:26:20.352Z",
+      "moisture": 79.89278511390765,
+      "output_voltage": 0.2836846068804139,
+      "output_current": 0.05304313020075469,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.052637681692618,
+      "converter_current": 0.1322673178553743
+    },
+    {
+      "timestamp": "2026-02-25T17:26:23.193Z",
+      "moisture": 82.03330804614755,
+      "output_voltage": 0.24049382199014174,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.084997338301499,
+      "converter_current": 0.14129203251717756
+    },
+    {
+      "timestamp": "2026-02-25T17:26:25.194Z",
+      "moisture": 84.00636410547136,
+      "output_voltage": 0.2292341743063432,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.947955569495677,
+      "converter_current": 0.1512267734609728
+    },
+    {
+      "timestamp": "2026-02-25T17:26:27.193Z",
+      "moisture": 83.07625193766813,
+      "output_voltage": 0.20934168186801794,
+      "output_current": 0.05841523237519125,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.085520340078255,
+      "converter_current": 0.16113883958937197
+    },
+    {
+      "timestamp": "2026-02-25T17:26:29.196Z",
+      "moisture": 84.19842888425065,
+      "output_voltage": 0.1702648464894776,
+      "output_current": 0.056056860271576234,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.090745463616989,
+      "converter_current": 0.15480182684049845
+    },
+    {
+      "timestamp": "2026-02-25T17:26:31.190Z",
+      "moisture": 86.14602636948499,
+      "output_voltage": 0.20638691181286112,
+      "output_current": 0.06391065194744415,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.000709937945953,
+      "converter_current": 0.1412901672503855
+    },
+    {
+      "timestamp": "2026-02-25T17:26:33.195Z",
+      "moisture": 86.46689611938832,
+      "output_voltage": 0.1590597700713456,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0569748822347185,
+      "converter_current": 0.14694003475553005
+    },
+    {
+      "timestamp": "2026-02-25T17:26:35.193Z",
+      "moisture": 85.18326555507477,
+      "output_voltage": 0.17167811128615865,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0856033827832094,
+      "converter_current": 0.16110581146913994
+    },
+    {
+      "timestamp": "2026-02-25T17:26:37.194Z",
+      "moisture": 83.12890565066111,
+      "output_voltage": 0.1579661306877892,
+      "output_current": 0.055791597617248015,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.989299576269447,
+      "converter_current": 0.17314407706609106
+    },
+    {
+      "timestamp": "2026-02-25T17:26:39.196Z",
+      "moisture": 80.65333615497151,
+      "output_voltage": 0.18629892660967337,
+      "output_current": 0.07081952609121112,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.963738234893019,
+      "converter_current": 0.1629302276756943
+    },
+    {
+      "timestamp": "2026-02-25T17:26:41.194Z",
+      "moisture": 80.13291912615887,
+      "output_voltage": 0.199189979857471,
+      "output_current": 0.08238246619687487,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.971425917272308,
+      "converter_current": 0.15679739850446417
+    },
+    {
+      "timestamp": "2026-02-25T17:26:43.189Z",
+      "moisture": 77.9163899464993,
+      "output_voltage": 0.17620596391588805,
+      "output_current": 0.104084700008604,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.093452963015535,
+      "converter_current": 0.15823261128708643
+    },
+    {
+      "timestamp": "2026-02-25T17:26:45.192Z",
+      "moisture": 75.94074296237177,
+      "output_voltage": 0.20592062402775652,
+      "output_current": 0.12209963790303371,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.958915146744445,
+      "converter_current": 0.17306438819153855
+    },
+    {
+      "timestamp": "2026-02-25T17:26:47.204Z",
+      "moisture": 78.29086249554689,
+      "output_voltage": 0.19057858359694269,
+      "output_current": 0.13892043501666865,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.061820989989766,
+      "converter_current": 0.17939353845528905
+    },
+    {
+      "timestamp": "2026-02-25T17:26:49.198Z",
+      "moisture": 76.70563425719752,
+      "output_voltage": 0.23477946190554172,
+      "output_current": 0.14206433751015313,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.049674126381702,
+      "converter_current": 0.17814167409923345
+    },
+    {
+      "timestamp": "2026-02-25T17:26:51.202Z",
+      "moisture": 77.761064721652,
+      "output_voltage": 0.20343879041697163,
+      "output_current": 0.15214821057773692,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.05685714079411,
+      "converter_current": 0.16937143822418704
+    },
+    {
+      "timestamp": "2026-02-25T17:26:53.208Z",
+      "moisture": 75.69647302806688,
+      "output_voltage": 0.1947430961190008,
+      "output_current": 0.1744854300149628,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.980594944654859,
+      "converter_current": 0.15512214051416623
+    },
+    {
+      "timestamp": "2026-02-25T17:26:55.196Z",
+      "moisture": 77.80687713314519,
+      "output_voltage": 0.2427263856633367,
+      "output_current": 0.16272393950587843,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0216541560971795,
+      "converter_current": 0.16997849624522904
+    },
+    {
+      "timestamp": "2026-02-25T17:26:57.193Z",
+      "moisture": 80.21155298573267,
+      "output_voltage": 0.20717402857939568,
+      "output_current": 0.18415567285591414,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.065524604413108,
+      "converter_current": 0.18274870730780673
+    },
+    {
+      "timestamp": "2026-02-25T17:26:59.190Z",
+      "moisture": 78.88775946253708,
+      "output_voltage": 0.22749559317797144,
+      "output_current": 0.20420815016789373,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.074082149238453,
+      "converter_current": 0.19441770003839515
+    },
+    {
+      "timestamp": "2026-02-25T17:27:01.198Z",
+      "moisture": 76.69099046245258,
+      "output_voltage": 0.2145510939044333,
+      "output_current": 0.2152837655370038,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.042692883387052,
+      "converter_current": 0.20305352536177526
+    },
+    {
+      "timestamp": "2026-02-25T17:27:03.192Z",
+      "moisture": 76.55905023117805,
+      "output_voltage": 0.21904324843274903,
+      "output_current": 0.20538483919752035,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.072697212839447,
+      "converter_current": 0.21139320463268776
+    },
+    {
+      "timestamp": "2026-02-25T17:27:05.203Z",
+      "moisture": 76.89825999328545,
+      "output_voltage": 0.1767612187123934,
+      "output_current": 0.2072247871766853,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0732213324928175,
+      "converter_current": 0.21737883266046562
+    },
+    {
+      "timestamp": "2026-02-25T17:27:07.195Z",
+      "moisture": 77.39846274782853,
+      "output_voltage": 0.22326139118330135,
+      "output_current": 0.20121829376498374,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.954033394447679,
+      "converter_current": 0.21512672939606436
+    },
+    {
+      "timestamp": "2026-02-25T17:27:09.196Z",
+      "moisture": 79.66886080831982,
+      "output_voltage": 0.21034234399286825,
+      "output_current": 0.20341179912639346,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.950492801281274,
+      "converter_current": 0.20603933006697023
+    },
+    {
+      "timestamp": "2026-02-25T17:27:11.200Z",
+      "moisture": 80.34135069899071,
+      "output_voltage": 0.23416179264627252,
+      "output_current": 0.22804605833696517,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.9063127825787864,
+      "converter_current": 0.2174968046331632
+    },
+    {
+      "timestamp": "2026-02-25T17:27:13.196Z",
+      "moisture": 79.64660415099405,
+      "output_voltage": 0.19770575156250614,
+      "output_current": 0.21096755339993908,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.9324464115936175,
+      "converter_current": 0.2141952677848678
+    },
+    {
+      "timestamp": "2026-02-25T17:27:15.199Z",
+      "moisture": 80.59345789422981,
+      "output_voltage": 0.19187250289507554,
+      "output_current": 0.2262151669519523,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.036226536461136,
+      "converter_current": 0.21351358294410472
+    },
+    {
+      "timestamp": "2026-02-25T17:27:16.359Z",
+      "moisture": 82.28001006620664,
+      "output_voltage": 0.2278427191573685,
+      "output_current": 0.21086970815236042,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.070375137723713,
+      "converter_current": 0.2223694472135754
+    },
+    {
+      "timestamp": "2026-02-25T17:27:18.347Z",
+      "moisture": 83.45251191510575,
+      "output_voltage": 0.22244829641303535,
+      "output_current": 0.19429496711639102,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.99890017877483,
+      "converter_current": 0.21867818833428224
+    },
+    {
+      "timestamp": "2026-02-25T17:27:20.356Z",
+      "moisture": 82.90873783335694,
+      "output_voltage": 0.19532342948386927,
+      "output_current": 0.19604172198476094,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.9159037506346035,
+      "converter_current": 0.21440158050375804
+    },
+    {
+      "timestamp": "2026-02-25T17:27:23.189Z",
+      "moisture": 80.51479851220898,
+      "output_voltage": 0.15672252292899794,
+      "output_current": 0.18193489511686467,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.055618999698451,
+      "converter_current": 0.20761122046343305
+    },
+    {
+      "timestamp": "2026-02-25T17:27:25.199Z",
+      "moisture": 79.4850107279369,
+      "output_voltage": 0.15984787484239432,
+      "output_current": 0.17657372348649203,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.937145132108338,
+      "converter_current": 0.2024349579546858
+    },
+    {
+      "timestamp": "2026-02-25T17:27:26.348Z",
+      "moisture": 81.21629537281673,
+      "output_voltage": 0.14313322883974655,
+      "output_current": 0.1760249550851197,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.9399131084865,
+      "converter_current": 0.19498458974992838
+    },
+    {
+      "timestamp": "2026-02-25T17:27:28.350Z",
+      "moisture": 83.007829593528,
+      "output_voltage": 0.1,
+      "output_current": 0.16529514503994044,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.025608060961695,
+      "converter_current": 0.18838595746641898
+    },
+    {
+      "timestamp": "2026-02-25T17:27:31.191Z",
+      "moisture": 84.51556136804133,
+      "output_voltage": 0.11787138168060679,
+      "output_current": 0.18602499999474517,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.93632720500342,
+      "converter_current": 0.20276457634749054
+    },
+    {
+      "timestamp": "2026-02-25T17:27:33.193Z",
+      "moisture": 86.61029671303544,
+      "output_voltage": 0.13111875707015247,
+      "output_current": 0.1855213360841537,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0099419906952765,
+      "converter_current": 0.20575880998329374
+    },
+    {
+      "timestamp": "2026-02-25T17:27:35.197Z",
+      "moisture": 87.2583784350125,
+      "output_voltage": 0.1651299891638507,
+      "output_current": 0.17773723877078113,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.930961195433965,
+      "converter_current": 0.20166338843625983
+    },
+    {
+      "timestamp": "2026-02-25T17:27:37.191Z",
+      "moisture": 88.29925483078507,
+      "output_voltage": 0.18422682079864228,
+      "output_current": 0.18999115342971884,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.951628215265988,
+      "converter_current": 0.2036207480683715
+    },
+    {
+      "timestamp": "2026-02-25T17:27:39.195Z",
+      "moisture": 88.36756790473254,
+      "output_voltage": 0.16831116790100634,
+      "output_current": 0.2077835634408828,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.910793912554049,
+      "converter_current": 0.19644930285916493
+    },
+    {
+      "timestamp": "2026-02-25T17:27:41.200Z",
+      "moisture": 88.58049701846016,
+      "output_voltage": 0.20261284375217203,
+      "output_current": 0.18681036555126893,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.066628696592473,
+      "converter_current": 0.20578175607362284
+    },
+    {
+      "timestamp": "2026-02-25T17:27:43.190Z",
+      "moisture": 87.0273163037853,
+      "output_voltage": 0.2333496739058829,
+      "output_current": 0.20744778889812523,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.913530497843722,
+      "converter_current": 0.1922631649838875
+    },
+    {
+      "timestamp": "2026-02-25T17:27:45.207Z",
+      "moisture": 88.41660273533623,
+      "output_voltage": 0.20187273392092508,
+      "output_current": 0.2119242675621619,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0198356420630486,
+      "converter_current": 0.17889864017728893
+    },
+    {
+      "timestamp": "2026-02-25T17:27:47.198Z",
+      "moisture": 87.40938487961438,
+      "output_voltage": 0.2468557954496136,
+      "output_current": 0.19815410166761033,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.978166071917125,
+      "converter_current": 0.17196860637549377
+    },
+    {
+      "timestamp": "2026-02-25T17:27:49.199Z",
+      "moisture": 89.23106077063292,
+      "output_voltage": 0.23754018485385806,
+      "output_current": 0.18517045488589737,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.99739306355225,
+      "converter_current": 0.15861179309696496
+    },
+    {
+      "timestamp": "2026-02-25T17:27:51.202Z",
+      "moisture": 89.77799771912443,
+      "output_voltage": 0.18918905898024743,
+      "output_current": 0.1788751361703052,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.948586783353229,
+      "converter_current": 0.15451948328036602
+    },
+    {
+      "timestamp": "2026-02-25T17:27:53.197Z",
+      "moisture": 88.97073816499353,
+      "output_voltage": 0.2234293984948655,
+      "output_current": 0.1669520362085193,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.949367944373514,
+      "converter_current": 0.14298777042554067
+    },
+    {
+      "timestamp": "2026-02-25T17:27:55.203Z",
+      "moisture": 88.31395070284704,
+      "output_voltage": 0.2532346243524995,
+      "output_current": 0.16181331693188628,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.016978770147571,
+      "converter_current": 0.15066696056129159
+    },
+    {
+      "timestamp": "2026-02-25T17:27:57.201Z",
+      "moisture": 85.96791923232131,
+      "output_voltage": 0.2969311132454473,
+      "output_current": 0.18397009847939919,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.942485574707137,
+      "converter_current": 0.13585898643482427
+    },
+    {
+      "timestamp": "2026-02-25T17:27:59.203Z",
+      "moisture": 85.17938131291116,
+      "output_voltage": 0.3398094755854133,
+      "output_current": 0.18012403031516225,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.035524229421194,
+      "converter_current": 0.142878518685264
+    },
+    {
+      "timestamp": "2026-02-25T17:28:01.201Z",
+      "moisture": 86.76192860780596,
+      "output_voltage": 0.33009619602526097,
+      "output_current": 0.19440882283502256,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.953325078846243,
+      "converter_current": 0.15397849854208084
+    },
+    {
+      "timestamp": "2026-02-25T17:28:03.198Z",
+      "moisture": 86.4672324641311,
+      "output_voltage": 0.3494191411632008,
+      "output_current": 0.1909153331261026,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.97688581319667,
+      "converter_current": 0.14154617758989743
+    },
+    {
+      "timestamp": "2026-02-25T17:28:05.197Z",
+      "moisture": 86.8708541897922,
+      "output_voltage": 0.31246888226044617,
+      "output_current": 0.1981368236720211,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.035954980140704,
+      "converter_current": 0.15356699769581617
+    },
+    {
+      "timestamp": "2026-02-25T17:28:07.201Z",
+      "moisture": 87.18824585180647,
+      "output_voltage": 0.35855602225239175,
+      "output_current": 0.17966580481462052,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.992267409204311,
+      "converter_current": 0.16496845206777608
+    },
+    {
+      "timestamp": "2026-02-25T17:28:09.193Z",
+      "moisture": 85.1432042313254,
+      "output_voltage": 0.31133211981011727,
+      "output_current": 0.17582341811847968,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.002801010838089,
+      "converter_current": 0.15536068910014553
+    },
+    {
+      "timestamp": "2026-02-25T17:28:11.192Z",
+      "moisture": 87.10008747566613,
+      "output_voltage": 0.29737424488904673,
+      "output_current": 0.18280988779357857,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.959401028187551,
+      "converter_current": 0.1523621673108114
+    },
+    {
+      "timestamp": "2026-02-25T17:28:13.189Z",
+      "moisture": 85.53542503198307,
+      "output_voltage": 0.29985213886117706,
+      "output_current": 0.20395488749617297,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.051157776586321,
+      "converter_current": 0.16398033019951558
+    },
+    {
+      "timestamp": "2026-02-25T17:28:15.198Z",
+      "moisture": 85.78862716175294,
+      "output_voltage": 0.34070109173067853,
+      "output_current": 0.1863992647972901,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.033538756182733,
+      "converter_current": 0.16720290094794074
+    },
+    {
+      "timestamp": "2026-02-25T17:28:17.203Z",
+      "moisture": 84.11691184813237,
+      "output_voltage": 0.3066644625395403,
+      "output_current": 0.18017895020552888,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.093241375650668,
+      "converter_current": 0.1798212083748464
+    },
+    {
+      "timestamp": "2026-02-25T17:28:19.201Z",
+      "moisture": 86.06112237628994,
+      "output_voltage": 0.26049342924650876,
+      "output_current": 0.1622844485509511,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.039302387822873,
+      "converter_current": 0.17759838659466784
+    },
+    {
+      "timestamp": "2026-02-25T17:28:21.202Z",
+      "moisture": 88.03154061074444,
+      "output_voltage": 0.2697625489671291,
+      "output_current": 0.14553049097614146,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.925795140538707,
+      "converter_current": 0.17541399342686867
+    },
+    {
+      "timestamp": "2026-02-25T17:28:23.198Z",
+      "moisture": 89.57905809709732,
+      "output_voltage": 0.26727754619278044,
+      "output_current": 0.12969657428554354,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.006727460003541,
+      "converter_current": 0.17036975169737983
+    },
+    {
+      "timestamp": "2026-02-25T17:28:25.200Z",
+      "moisture": 88.49622741867007,
+      "output_voltage": 0.24746775554791112,
+      "output_current": 0.14263410087621697,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.052615625800303,
+      "converter_current": 0.16829385937156682
+    },
+    {
+      "timestamp": "2026-02-25T17:28:27.199Z",
+      "moisture": 88.57665146540945,
+      "output_voltage": 0.21830074561170335,
+      "output_current": 0.1380953672135882,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.918094880389475,
+      "converter_current": 0.177582931015576
+    },
+    {
+      "timestamp": "2026-02-25T17:28:29.197Z",
+      "moisture": 87.97055550831546,
+      "output_voltage": 0.229487705348918,
+      "output_current": 0.13324097186699377,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.05226865349154,
+      "converter_current": 0.19089819022027657
+    },
+    {
+      "timestamp": "2026-02-25T17:28:46.201Z",
+      "moisture": 86.56734179539632,
+      "output_voltage": 0.23230420728645088,
+      "output_current": 0.14271932668385207,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.901784138938116,
+      "converter_current": 0.18671238823180564
+    },
+    {
+      "timestamp": "2026-02-25T17:29:46.198Z",
+      "moisture": 87.5078011244796,
+      "output_voltage": 0.19176179493934722,
+      "output_current": 0.1353504100925866,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.949991619359241,
+      "converter_current": 0.17260513605144864
+    },
+    {
+      "timestamp": "2026-02-25T17:30:46.198Z",
+      "moisture": 87.41594933121596,
+      "output_voltage": 0.17601097155978218,
+      "output_current": 0.11496656471267183,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0071768947995,
+      "converter_current": 0.18656831353962763
+    },
+    {
+      "timestamp": "2026-02-25T17:31:46.202Z",
+      "moisture": 88.92772262001539,
+      "output_voltage": 0.2025683095058891,
+      "output_current": 0.09373846653787798,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.983670633627544,
+      "converter_current": 0.1978752464457855
+    },
+    {
+      "timestamp": "2026-02-25T17:32:46.201Z",
+      "moisture": 88.77610923588239,
+      "output_voltage": 0.20926634613728826,
+      "output_current": 0.10502933455655854,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.998607023699541,
+      "converter_current": 0.20836966143924762
+    },
+    {
+      "timestamp": "2026-02-25T17:32:58.395Z",
+      "moisture": 91.27448640702384,
+      "output_voltage": 0.1887300715365781,
+      "output_current": 0.08529459836100255,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0928333915113795,
+      "converter_current": 0.20897347464704266
+    },
+    {
+      "timestamp": "2026-02-25T17:33:01.201Z",
+      "moisture": 89.27313732492617,
+      "output_voltage": 0.16274462356047284,
+      "output_current": 0.06640924356318686,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.945501568171809,
+      "converter_current": 0.21862287523434482
+    },
+    {
+      "timestamp": "2026-02-25T17:33:03.244Z",
+      "moisture": 89.5443398871462,
+      "output_voltage": 0.2015890270345583,
+      "output_current": 0.051122984935477525,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.97228120698696,
+      "converter_current": 0.2334512338023837
+    },
+    {
+      "timestamp": "2026-02-25T17:33:05.200Z",
+      "moisture": 87.0598386658798,
+      "output_voltage": 0.18344800395571256,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.980640030490749,
+      "converter_current": 0.23002518459588323
+    },
+    {
+      "timestamp": "2026-02-25T17:33:07.189Z",
+      "moisture": 88.98618145346715,
+      "output_voltage": 0.20237158684083056,
+      "output_current": 0.0720692907747113,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0862821962212585,
+      "converter_current": 0.24373302116144252
+    },
+    {
+      "timestamp": "2026-02-25T17:33:09.194Z",
+      "moisture": 90.46839329244541,
+      "output_voltage": 0.24902692921557926,
+      "output_current": 0.06386924981665067,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.067393027917946,
+      "converter_current": 0.24286270145647865
+    },
+    {
+      "timestamp": "2026-02-25T17:33:11.201Z",
+      "moisture": 91.91195782854673,
+      "output_voltage": 0.2695779076743154,
+      "output_current": 0.0513100341568478,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.96039850175186,
+      "converter_current": 0.2558493481446822
+    },
+    {
+      "timestamp": "2026-02-25T17:33:13.200Z",
+      "moisture": 93.66415764357102,
+      "output_voltage": 0.29432964875161916,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.972463123763187,
+      "converter_current": 0.24672096205863225
+    },
+    {
+      "timestamp": "2026-02-25T17:33:15.190Z",
+      "moisture": 94.42932558855412,
+      "output_voltage": 0.30381454842425704,
+      "output_current": 0.06030761924660447,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.949330665512701,
+      "converter_current": 0.25708391736551695
+    },
+    {
+      "timestamp": "2026-02-25T17:33:17.193Z",
+      "moisture": 92.33000526764305,
+      "output_voltage": 0.34510899377111925,
+      "output_current": 0.06659145897107334,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.93937970362502,
+      "converter_current": 0.24413476840598036
+    },
+    {
+      "timestamp": "2026-02-25T17:33:19.253Z",
+      "moisture": 94.46173070270102,
+      "output_voltage": 0.3083432856148064,
+      "output_current": 0.07522125415627744,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.042343264444678,
+      "converter_current": 0.24111347983835743
+    },
+    {
+      "timestamp": "2026-02-25T17:33:21.519Z",
+      "moisture": 92.26324727903425,
+      "output_voltage": 0.35349358474397313,
+      "output_current": 0.09877044740413513,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.940930801573229,
+      "converter_current": 0.24387343127730518
+    },
+    {
+      "timestamp": "2026-02-25T17:33:23.191Z",
+      "moisture": 91.9352278986191,
+      "output_voltage": 0.3049955381307238,
+      "output_current": 0.08914860748767398,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.044157456409271,
+      "converter_current": 0.24064339205612437
+    },
+    {
+      "timestamp": "2026-02-25T17:33:25.189Z",
+      "moisture": 92.91464750724184,
+      "output_voltage": 0.30307029233466165,
+      "output_current": 0.10157734693540603,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.010394532419257,
+      "converter_current": 0.24926513829485158
+    },
+    {
+      "timestamp": "2026-02-25T17:33:27.199Z",
+      "moisture": 94.952194543683,
+      "output_voltage": 0.29095597318688526,
+      "output_current": 0.10993922970985827,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.01086486054283,
+      "converter_current": 0.24621595752773598
+    },
+    {
+      "timestamp": "2026-02-25T17:33:29.190Z",
+      "moisture": 95,
+      "output_voltage": 0.3178285504753019,
+      "output_current": 0.11285685174201152,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.9060052228702125,
+      "converter_current": 0.24012316515131732
+    },
+    {
+      "timestamp": "2026-02-25T17:33:31.194Z",
+      "moisture": 95,
+      "output_voltage": 0.2906782118086002,
+      "output_current": 0.129465871476692,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.913828444366023,
+      "converter_current": 0.24053124458582484
+    },
+    {
+      "timestamp": "2026-02-25T17:33:33.189Z",
+      "moisture": 92.8936347526815,
+      "output_voltage": 0.3031288657625603,
+      "output_current": 0.13247622429784786,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0441148676682435,
+      "converter_current": 0.24031447305239334
+    },
+    {
+      "timestamp": "2026-02-25T17:33:35.196Z",
+      "moisture": 91.86938052253478,
+      "output_voltage": 0.3083964110095774,
+      "output_current": 0.13292080502192838,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.054022783982765,
+      "converter_current": 0.2342773571568174
+    },
+    {
+      "timestamp": "2026-02-25T17:33:37.197Z",
+      "moisture": 93.22518728911315,
+      "output_voltage": 0.3331934001236631,
+      "output_current": 0.12164030553431184,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.996539843346832,
+      "converter_current": 0.2367202403930065
+    },
+    {
+      "timestamp": "2026-02-25T17:33:39.198Z",
+      "moisture": 94.17147323546958,
+      "output_voltage": 0.2867908048205433,
+      "output_current": 0.13488979507280507,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.008288723276814,
+      "converter_current": 0.2328994411137576
+    },
+    {
+      "timestamp": "2026-02-25T17:33:41.202Z",
+      "moisture": 95,
+      "output_voltage": 0.32306315419549964,
+      "output_current": 0.15823418431602204,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.92179563499355,
+      "converter_current": 0.22283757307012642
+    },
+    {
+      "timestamp": "2026-02-25T17:33:42.349Z",
+      "moisture": 93.23530380704722,
+      "output_voltage": 0.3214014536367281,
+      "output_current": 0.17510650409250356,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.956419632390266,
+      "converter_current": 0.2172702970882671
+    },
+    {
+      "timestamp": "2026-02-25T17:33:44.353Z",
+      "moisture": 91.0953653569826,
+      "output_voltage": 0.3600131831165079,
+      "output_current": 0.15969167457861494,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.910920259188374,
+      "converter_current": 0.2186009185129056
+    },
+    {
+      "timestamp": "2026-02-25T17:33:47.199Z",
+      "moisture": 89.52586816521163,
+      "output_voltage": 0.3861784109888898,
+      "output_current": 0.14486796275850142,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.048718196966511,
+      "converter_current": 0.22505216491561078
+    },
+    {
+      "timestamp": "2026-02-25T17:33:49.191Z",
+      "moisture": 89.81947618986445,
+      "output_voltage": 0.42875225437191095,
+      "output_current": 0.1505105139209811,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.964837506682375,
+      "converter_current": 0.22567281482894797
+    },
+    {
+      "timestamp": "2026-02-25T17:33:51.190Z",
+      "moisture": 88.24431197451163,
+      "output_voltage": 0.4274119227923707,
+      "output_current": 0.1423746946156953,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.923894767869346,
+      "converter_current": 0.2404043854621227
+    },
+    {
+      "timestamp": "2026-02-25T17:33:53.198Z",
+      "moisture": 87.29751107167446,
+      "output_voltage": 0.39134836574962883,
+      "output_current": 0.14190008112353078,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.097066560574745,
+      "converter_current": 0.2380226979906127
+    },
+    {
+      "timestamp": "2026-02-25T17:33:55.202Z",
+      "moisture": 85.42994539125986,
+      "output_voltage": 0.3881304806679832,
+      "output_current": 0.15985405839889139,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.993769498557127,
+      "converter_current": 0.2475608422720974
+    },
+    {
+      "timestamp": "2026-02-25T17:33:57.200Z",
+      "moisture": 86.35387879243702,
+      "output_voltage": 0.41226615091502894,
+      "output_current": 0.16383519285493117,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.07516195267624,
+      "converter_current": 0.24825672868360898
+    },
+    {
+      "timestamp": "2026-02-25T17:33:59.214Z",
+      "moisture": 85.04322177852887,
+      "output_voltage": 0.393740887513245,
+      "output_current": 0.1675943445354219,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.004652459020366,
+      "converter_current": 0.2434669265763782
+    },
+    {
+      "timestamp": "2026-02-25T17:34:01.198Z",
+      "moisture": 84.70562210519329,
+      "output_voltage": 0.4106256981155641,
+      "output_current": 0.1696295112287059,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.902235296699768,
+      "converter_current": 0.24234406803615746
+    },
+    {
+      "timestamp": "2026-02-25T17:34:03.193Z",
+      "moisture": 82.89401423291302,
+      "output_voltage": 0.4482457622245327,
+      "output_current": 0.16176715540803063,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.928853072516632,
+      "converter_current": 0.2488732541746189
+    },
+    {
+      "timestamp": "2026-02-25T17:34:05.203Z",
+      "moisture": 80.83874923657781,
+      "output_voltage": 0.47413357802860784,
+      "output_current": 0.17276363673732303,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.992133475830964,
+      "converter_current": 0.24862105389073857
+    },
+    {
+      "timestamp": "2026-02-25T17:34:07.202Z",
+      "moisture": 78.93147516181028,
+      "output_voltage": 0.5185510495699671,
+      "output_current": 0.16143410902762764,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.006367212201241,
+      "converter_current": 0.2395906032964767
+    },
+    {
+      "timestamp": "2026-02-25T17:34:09.188Z",
+      "moisture": 77.26302526140098,
+      "output_voltage": 0.521455770130056,
+      "output_current": 0.17731593642378987,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.961019327505336,
+      "converter_current": 0.24340714442978983
+    },
+    {
+      "timestamp": "2026-02-25T17:34:11.215Z",
+      "moisture": 75.12490770039987,
+      "output_voltage": 0.48440413504358665,
+      "output_current": 0.18170083346351845,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.928942908565956,
+      "converter_current": 0.2305795500279678
+    },
+    {
+      "timestamp": "2026-02-25T17:34:13.202Z",
+      "moisture": 77.4733556260896,
+      "output_voltage": 0.46334894480989,
+      "output_current": 0.19261999920897857,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.937294765027213,
+      "converter_current": 0.23051281274505808
+    },
+    {
+      "timestamp": "2026-02-25T17:34:15.192Z",
+      "moisture": 78.4773558663445,
+      "output_voltage": 0.4301354474347732,
+      "output_current": 0.17745870350243884,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.978864013807058,
+      "converter_current": 0.22745700849322512
+    },
+    {
+      "timestamp": "2026-02-25T17:34:17.196Z",
+      "moisture": 79.44851621264652,
+      "output_voltage": 0.43768940963446534,
+      "output_current": 0.18051589533265885,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.085596035549535,
+      "converter_current": 0.23496336938305318
+    },
+    {
+      "timestamp": "2026-02-25T17:34:19.191Z",
+      "moisture": 77.04745286483208,
+      "output_voltage": 0.45879575349437757,
+      "output_current": 0.1726434681863042,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.944724961419062,
+      "converter_current": 0.22096657062382147
+    },
+    {
+      "timestamp": "2026-02-25T17:34:21.199Z",
+      "moisture": 77.9876800790222,
+      "output_voltage": 0.4702548912719656,
+      "output_current": 0.15889003663720463,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.002161053383574,
+      "converter_current": 0.2076409618007869
+    },
+    {
+      "timestamp": "2026-02-25T17:34:23.202Z",
+      "moisture": 75.63119587223493,
+      "output_voltage": 0.519934229749444,
+      "output_current": 0.1541983859084078,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.991894052669815,
+      "converter_current": 0.1940330041628552
+    },
+    {
+      "timestamp": "2026-02-25T17:34:25.192Z",
+      "moisture": 77.91128943842067,
+      "output_voltage": 0.5575396718140067,
+      "output_current": 0.14257517806831038,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.098722943141903,
+      "converter_current": 0.1995948974472557
+    },
+    {
+      "timestamp": "2026-02-25T17:34:27.188Z",
+      "moisture": 78.37389585385144,
+      "output_voltage": 0.5905110768979211,
+      "output_current": 0.12613764997366994,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.035311348974049,
+      "converter_current": 0.19126254984747393
+    },
+    {
+      "timestamp": "2026-02-25T17:34:29.191Z",
+      "moisture": 80.21038606542393,
+      "output_voltage": 0.5465127629116419,
+      "output_current": 0.11122766661602498,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.963388238646253,
+      "converter_current": 0.1766992076804506
+    },
+    {
+      "timestamp": "2026-02-25T17:34:30.349Z",
+      "moisture": 78.47226780990647,
+      "output_voltage": 0.49735711218477224,
+      "output_current": 0.09766079785530567,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.003934830209518,
+      "converter_current": 0.16825338758581787
+    },
+    {
+      "timestamp": "2026-02-25T17:34:32.352Z",
+      "moisture": 80.89096784090685,
+      "output_voltage": 0.4567885080564121,
+      "output_current": 0.10864588238060793,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.989250631831008,
+      "converter_current": 0.15898507506057563
+    },
+    {
+      "timestamp": "2026-02-25T17:34:34.352Z",
+      "moisture": 80.48322686842124,
+      "output_voltage": 0.4358944344291955,
+      "output_current": 0.11336476258938033,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.950891627703003,
+      "converter_current": 0.15032986886028685
+    },
+    {
+      "timestamp": "2026-02-25T17:34:36.346Z",
+      "moisture": 81.79680637059772,
+      "output_voltage": 0.42859312286946144,
+      "output_current": 0.09529307866159695,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.901487882418492,
+      "converter_current": 0.14237401892373394
+    },
+    {
+      "timestamp": "2026-02-25T17:34:38.352Z",
+      "moisture": 80.88156240233238,
+      "output_voltage": 0.47126422515543875,
+      "output_current": 0.1153314292057681,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.9546033693711005,
+      "converter_current": 0.14463559028901907
+    },
+    {
+      "timestamp": "2026-02-25T17:34:40.354Z",
+      "moisture": 81.61236866493834,
+      "output_voltage": 0.44508360069944075,
+      "output_current": 0.09315126888164171,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.023754684341007,
+      "converter_current": 0.13306201056552958
+    },
+    {
+      "timestamp": "2026-02-25T17:34:42.354Z",
+      "moisture": 81.07374467820411,
+      "output_voltage": 0.4026810282414649,
+      "output_current": 0.09754239599380017,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.073217638651549,
+      "converter_current": 0.12247240415424347
+    },
+    {
+      "timestamp": "2026-02-25T17:34:44.350Z",
+      "moisture": 82.7416007620246,
+      "output_voltage": 0.39949522587476494,
+      "output_current": 0.1100472024269023,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.998081202277193,
+      "converter_current": 0.11272430018218448
+    },
+    {
+      "timestamp": "2026-02-25T17:34:47.212Z",
+      "moisture": 84.08898496723937,
+      "output_voltage": 0.3567576105209983,
+      "output_current": 0.09342595839291683,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.938874078700275,
+      "converter_current": 0.1159875597260477
+    },
+    {
+      "timestamp": "2026-02-25T17:34:49.196Z",
+      "moisture": 81.85276392479736,
+      "output_voltage": 0.3566720172089057,
+      "output_current": 0.07658413766102715,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.922246741719959,
+      "converter_current": 0.11035416322828157
+    },
+    {
+      "timestamp": "2026-02-25T17:34:51.200Z",
+      "moisture": 83.25604417064118,
+      "output_voltage": 0.4002334567831246,
+      "output_current": 0.06034445890674961,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.960123147039665,
+      "converter_current": 0.09575751520810553
+    },
+    {
+      "timestamp": "2026-02-25T17:34:53.190Z",
+      "moisture": 85.09675932222274,
+      "output_voltage": 0.38394699475019756,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.908621132084001,
+      "converter_current": 0.08338666382494234
+    },
+    {
+      "timestamp": "2026-02-25T17:34:55.200Z",
+      "moisture": 83.88574395573815,
+      "output_voltage": 0.38044813209468376,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.047799894692079,
+      "converter_current": 0.08806172270299692
+    },
+    {
+      "timestamp": "2026-02-25T17:34:57.216Z",
+      "moisture": 83.8217061560213,
+      "output_voltage": 0.38788935812982,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.977267113577072,
+      "converter_current": 0.09865235319332659
+    },
+    {
+      "timestamp": "2026-02-25T17:34:59.197Z",
+      "moisture": 82.9233562253004,
+      "output_voltage": 0.42540214222428635,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.926888791649816,
+      "converter_current": 0.10816102589598771
+    },
+    {
+      "timestamp": "2026-02-25T17:35:01.201Z",
+      "moisture": 82.66585909724571,
+      "output_voltage": 0.46289777301931,
+      "output_current": 0.050600649003065365,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.053895916796628,
+      "converter_current": 0.12137838942791102
+    },
+    {
+      "timestamp": "2026-02-25T17:35:03.201Z",
+      "moisture": 81.45988515181405,
+      "output_voltage": 0.4443968355989278,
+      "output_current": 0.0682733235612115,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.953942389769972,
+      "converter_current": 0.11933262192475298
+    },
+    {
+      "timestamp": "2026-02-25T17:35:05.218Z",
+      "moisture": 80.23317591516548,
+      "output_voltage": 0.47153386378096107,
+      "output_current": 0.08447149576381201,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.030855958248566,
+      "converter_current": 0.11693595414975927
+    },
+    {
+      "timestamp": "2026-02-25T17:35:07.204Z",
+      "moisture": 80.32485756382351,
+      "output_voltage": 0.4559210435816402,
+      "output_current": 0.06696908642375266,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.984226848713134,
+      "converter_current": 0.10659098302126173
+    },
+    {
+      "timestamp": "2026-02-25T17:35:09.194Z",
+      "moisture": 81.39986844904007,
+      "output_voltage": 0.4604730992477799,
+      "output_current": 0.07234013043700495,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.068431896651999,
+      "converter_current": 0.09303804284109153
+    },
+    {
+      "timestamp": "2026-02-25T17:35:11.190Z",
+      "moisture": 83.54413911412436,
+      "output_voltage": 0.4401199329757869,
+      "output_current": 0.06274028925948505,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.093903231346539,
+      "converter_current": 0.08879399755845731
+    },
+    {
+      "timestamp": "2026-02-25T17:35:13.189Z",
+      "moisture": 82.43669488345304,
+      "output_voltage": 0.42764617674172045,
+      "output_current": 0.07609554371681107,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.086837990147816,
+      "converter_current": 0.07502342607554342
+    },
+    {
+      "timestamp": "2026-02-25T17:35:15.202Z",
+      "moisture": 82.6869190043298,
+      "output_voltage": 0.455195804174586,
+      "output_current": 0.07441181323498035,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.985866486782891,
+      "converter_current": 0.07747925506386456
+    },
+    {
+      "timestamp": "2026-02-25T17:35:17.199Z",
+      "moisture": 82.39090120146454,
+      "output_voltage": 0.4302912507719433,
+      "output_current": 0.07059137819782971,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.934164739396504,
+      "converter_current": 0.08820015755033281
+    },
+    {
+      "timestamp": "2026-02-25T17:35:19.193Z",
+      "moisture": 81.69340506983593,
+      "output_voltage": 0.442675344720883,
+      "output_current": 0.09245868426339682,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.942435771791684,
+      "converter_current": 0.0739561287712484
+    },
+    {
+      "timestamp": "2026-02-25T17:35:21.198Z",
+      "moisture": 81.656534414801,
+      "output_voltage": 0.40680235316422003,
+      "output_current": 0.09213132448066852,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.9773792558768575,
+      "converter_current": 0.08465935786587152
+    },
+    {
+      "timestamp": "2026-02-25T17:35:23.197Z",
+      "moisture": 79.17223768821819,
+      "output_voltage": 0.417968988648427,
+      "output_current": 0.11135031464636912,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.005453919623506,
+      "converter_current": 0.08273336386247111
+    },
+    {
+      "timestamp": "2026-02-25T17:35:25.194Z",
+      "moisture": 77.72961030129503,
+      "output_voltage": 0.4327745915050533,
+      "output_current": 0.09335390623129688,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.974660011537191,
+      "converter_current": 0.07511288711789912
+    },
+    {
+      "timestamp": "2026-02-25T17:35:27.205Z",
+      "moisture": 76.24789505913006,
+      "output_voltage": 0.40541355854142574,
+      "output_current": 0.11405028333661293,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0375147670533655,
+      "converter_current": 0.06637158376070904
+    },
+    {
+      "timestamp": "2026-02-25T17:35:29.200Z",
+      "moisture": 78.45716711884407,
+      "output_voltage": 0.4002356400363462,
+      "output_current": 0.12544337874898825,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.097948436970334,
+      "converter_current": 0.07142652466086885
+    },
+    {
+      "timestamp": "2026-02-25T17:35:31.190Z",
+      "moisture": 79.70163337191201,
+      "output_voltage": 0.3509508013960012,
+      "output_current": 0.11707189398630426,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.968822265870551,
+      "converter_current": 0.06776015746777536
+    },
+    {
+      "timestamp": "2026-02-25T17:35:33.194Z",
+      "moisture": 77.60645689703595,
+      "output_voltage": 0.32525558819579287,
+      "output_current": 0.1415648601812819,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.969727625895464,
+      "converter_current": 0.06445280700195155
+    },
+    {
+      "timestamp": "2026-02-25T17:35:35.198Z",
+      "moisture": 76.34455088296912,
+      "output_voltage": 0.35251422990752024,
+      "output_current": 0.13852127143573342,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.903918163537016,
+      "converter_current": 0.05376704120830958
+    },
+    {
+      "timestamp": "2026-02-25T17:35:37.201Z",
+      "moisture": 76.19913125500432,
+      "output_voltage": 0.3866993598643544,
+      "output_current": 0.11857006328671485,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.047943078263608,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:35:39.190Z",
+      "moisture": 78.1319236121226,
+      "output_voltage": 0.4207330766190901,
+      "output_current": 0.12806026428648626,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.096832003842956,
+      "converter_current": 0.05363000810547904
+    },
+    {
+      "timestamp": "2026-02-25T17:35:41.192Z",
+      "moisture": 77.9918038906081,
+      "output_voltage": 0.3900129632051893,
+      "output_current": 0.11981562664397807,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.01183345128937,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:35:43.193Z",
+      "moisture": 78.46222649041731,
+      "output_voltage": 0.34629501518773104,
+      "output_current": 0.13265177471506942,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.063715839398937,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:35:46.198Z",
+      "moisture": 77.1684641597918,
+      "output_voltage": 0.39252547262171467,
+      "output_current": 0.12602012369641147,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0029245655912105,
+      "converter_current": 0.059862550631347114
+    },
+    {
+      "timestamp": "2026-02-25T17:35:53.194Z",
+      "moisture": 76.27556513706269,
+      "output_voltage": 0.3505982014155023,
+      "output_current": 0.11635865800912638,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0931443375635945,
+      "converter_current": 0.0627801471987387
+    },
+    {
+      "timestamp": "2026-02-25T17:35:54.352Z",
+      "moisture": 74.8229673720132,
+      "output_voltage": 0.33704713236636913,
+      "output_current": 0.09998881016641692,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.033644553500927,
+      "converter_current": 0.06138788384492179
+    },
+    {
+      "timestamp": "2026-02-25T17:35:56.351Z",
+      "moisture": 74.54763961992985,
+      "output_voltage": 0.30199562131237473,
+      "output_current": 0.09578443705478633,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.091121094731789,
+      "converter_current": 0.07533777903621118
+    },
+    {
+      "timestamp": "2026-02-25T17:37:58.002Z",
+      "moisture": 74.78547362351561,
+      "output_voltage": 0.32534003488108365,
+      "output_current": 0.08197346303634483,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.980717585035961,
+      "converter_current": 0.07018876041271077
+    },
+    {
+      "timestamp": "2026-02-25T17:38:00.001Z",
+      "moisture": 72.50326435863882,
+      "output_voltage": 0.3341677425036448,
+      "output_current": 0.0661695459735733,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.904457896595956,
+      "converter_current": 0.0766798800941824
+    },
+    {
+      "timestamp": "2026-02-25T17:38:02.004Z",
+      "moisture": 72.2858658186496,
+      "output_voltage": 0.3611430645855883,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.064617972195945,
+      "converter_current": 0.062303872567255246
+    },
+    {
+      "timestamp": "2026-02-25T17:38:04.013Z",
+      "moisture": 72.8812687076012,
+      "output_voltage": 0.40846615302860206,
+      "output_current": 0.06525022185645021,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.003066961920395,
+      "converter_current": 0.0646239292488281
+    },
+    {
+      "timestamp": "2026-02-25T17:38:06.003Z",
+      "moisture": 73.28122810313342,
+      "output_voltage": 0.3793303321478222,
+      "output_current": 0.07825257807992535,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.018590697663708,
+      "converter_current": 0.05965762257330753
+    },
+    {
+      "timestamp": "2026-02-25T17:38:08.006Z",
+      "moisture": 72.84260030659068,
+      "output_voltage": 0.3609585406104457,
+      "output_current": 0.07282754429794643,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.963693556681961,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:38:10.001Z",
+      "moisture": 73.99111200087965,
+      "output_voltage": 0.37086807693971563,
+      "output_current": 0.06441818404617193,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.9793490566540655,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:38:12.011Z",
+      "moisture": 74.82382811529945,
+      "output_voltage": 0.40209192715600284,
+      "output_current": 0.06324684621673382,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.014795903034383,
+      "converter_current": 0.05080073391292862
+    },
+    {
+      "timestamp": "2026-02-25T17:38:14.003Z",
+      "moisture": 75.2548808648224,
+      "output_voltage": 0.4381658240323542,
+      "output_current": 0.07098066766221374,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.923171052933755,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:38:16.012Z",
+      "moisture": 73.09234937924232,
+      "output_voltage": 0.4456758271932563,
+      "output_current": 0.07854943916476122,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.911461811822163,
+      "converter_current": 0.05373167950293913
+    },
+    {
+      "timestamp": "2026-02-25T17:38:17.997Z",
+      "moisture": 73.29888371075594,
+      "output_voltage": 0.4443848551260891,
+      "output_current": 0.06506116316046365,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0193453757566715,
+      "converter_current": 0.06652886102076933
+    },
+    {
+      "timestamp": "2026-02-25T17:38:20.002Z",
+      "moisture": 72.13020780810271,
+      "output_voltage": 0.4247866678436754,
+      "output_current": 0.05660380864161814,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.919924330795092,
+      "converter_current": 0.057070359865513356
+    },
+    {
+      "timestamp": "2026-02-25T17:38:22.199Z",
+      "moisture": 71.43820468637693,
+      "output_voltage": 0.4056248145174707,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0253018554560915,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:38:24.204Z",
+      "moisture": 73.81566594419753,
+      "output_voltage": 0.40945713437382697,
+      "output_current": 0.06761607924198357,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.9618145254329535,
+      "converter_current": 0.05234486223909569
+    },
+    {
+      "timestamp": "2026-02-25T17:38:26.190Z",
+      "moisture": 71.85613508562541,
+      "output_voltage": 0.4202750683934631,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.046022111020905,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:38:28.197Z",
+      "moisture": 70.79597274618932,
+      "output_voltage": 0.43854019254614846,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.075406726487552,
+      "converter_current": 0.05044945046452259
+    },
+    {
+      "timestamp": "2026-02-25T17:38:30.202Z",
+      "moisture": 72.78813314163757,
+      "output_voltage": 0.40494291766918095,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.988716843952788,
+      "converter_current": 0.06330726632336452
+    },
+    {
+      "timestamp": "2026-02-25T17:38:32.205Z",
+      "moisture": 74.47505383852557,
+      "output_voltage": 0.3866490412260541,
+      "output_current": 0.0687875890934397,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0526877748238945,
+      "converter_current": 0.06835673054644902
+    },
+    {
+      "timestamp": "2026-02-25T17:38:34.201Z",
+      "moisture": 75.94043381467999,
+      "output_voltage": 0.4053274418800464,
+      "output_current": 0.07058340509366245,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.053164002571442,
+      "converter_current": 0.07037797838426878
+    },
+    {
+      "timestamp": "2026-02-25T17:38:36.191Z",
+      "moisture": 75.48162720516484,
+      "output_voltage": 0.3652472745662492,
+      "output_current": 0.09317256117906064,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.996934928639835,
+      "converter_current": 0.06457313361276537
+    },
+    {
+      "timestamp": "2026-02-25T17:38:38.003Z",
+      "moisture": 76.05812552707071,
+      "output_voltage": 0.33374235726647244,
+      "output_current": 0.11156846444205674,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.957848161038727,
+      "converter_current": 0.06915938629970639
+    },
+    {
+      "timestamp": "2026-02-25T17:38:40.203Z",
+      "moisture": 74.24781969698486,
+      "output_voltage": 0.3179888237511372,
+      "output_current": 0.12961921647647712,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.9309327524479025,
+      "converter_current": 0.05991356789677774
+    },
+    {
+      "timestamp": "2026-02-25T17:38:42.196Z",
+      "moisture": 76.18073571529985,
+      "output_voltage": 0.3376461063638662,
+      "output_current": 0.11726863974231286,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.084755781193231,
+      "converter_current": 0.06740991678555647
+    },
+    {
+      "timestamp": "2026-02-25T17:38:44.204Z",
+      "moisture": 78.63220482662027,
+      "output_voltage": 0.3194486661508016,
+      "output_current": 0.09509342089344505,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.909362920082813,
+      "converter_current": 0.0619611176342085
+    },
+    {
+      "timestamp": "2026-02-25T17:38:46.197Z",
+      "moisture": 81.08001896518998,
+      "output_voltage": 0.2963399919382833,
+      "output_current": 0.10779153761803616,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0443613824539275,
+      "converter_current": 0.0690263164306498
+    },
+    {
+      "timestamp": "2026-02-25T17:38:48.198Z",
+      "moisture": 81.47207183302535,
+      "output_voltage": 0.33282157455542793,
+      "output_current": 0.10465724019037854,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.976173697905281,
+      "converter_current": 0.056833984494653905
+    },
+    {
+      "timestamp": "2026-02-25T17:38:50.193Z",
+      "moisture": 82.58321196913613,
+      "output_voltage": 0.2990104049908664,
+      "output_current": 0.09910683150169426,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.901344950065651,
+      "converter_current": 0.07048039729899916
+    },
+    {
+      "timestamp": "2026-02-25T17:38:52.201Z",
+      "moisture": 82.72005556011143,
+      "output_voltage": 0.2639234791683227,
+      "output_current": 0.0991139788703782,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.052561221028419,
+      "converter_current": 0.07906538496052651
+    },
+    {
+      "timestamp": "2026-02-25T17:38:54.201Z",
+      "moisture": 80.98724075746526,
+      "output_voltage": 0.23932722534169654,
+      "output_current": 0.09108631319633953,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.09007854206776,
+      "converter_current": 0.0741758894192424
+    },
+    {
+      "timestamp": "2026-02-25T17:38:56.222Z",
+      "moisture": 80.30214197598076,
+      "output_voltage": 0.2648061223793679,
+      "output_current": 0.08256935655623929,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.047941879183299,
+      "converter_current": 0.063764851515081
+    },
+    {
+      "timestamp": "2026-02-25T17:38:58.188Z",
+      "moisture": 81.98668206774485,
+      "output_voltage": 0.27210367865514795,
+      "output_current": 0.09629371053175798,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0853239470964,
+      "converter_current": 0.06547902857905892
+    },
+    {
+      "timestamp": "2026-02-25T17:39:00.189Z",
+      "moisture": 81.55753639624356,
+      "output_voltage": 0.2532893374642045,
+      "output_current": 0.09764787225702393,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.004099399970468,
+      "converter_current": 0.05738195534645887
+    },
+    {
+      "timestamp": "2026-02-25T17:39:02.205Z",
+      "moisture": 82.88723107477912,
+      "output_voltage": 0.23468392262463797,
+      "output_current": 0.09784245806248851,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.020727736704324,
+      "converter_current": 0.06679717342398556
+    },
+    {
+      "timestamp": "2026-02-25T17:39:04.188Z",
+      "moisture": 82.61455545447147,
+      "output_voltage": 0.26436744595347283,
+      "output_current": 0.10266572033652929,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.07401009928112,
+      "converter_current": 0.05335458304647433
+    },
+    {
+      "timestamp": "2026-02-25T17:39:06.190Z",
+      "moisture": 80.77934211824112,
+      "output_voltage": 0.2771691951906267,
+      "output_current": 0.08843706470387783,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.038960436567578,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:39:08.199Z",
+      "moisture": 81.99206607277168,
+      "output_voltage": 0.250246452479143,
+      "output_current": 0.09386879497602917,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.913661520334552,
+      "converter_current": 0.05488403130957187
+    },
+    {
+      "timestamp": "2026-02-25T17:39:10.201Z",
+      "moisture": 83.15597074729484,
+      "output_voltage": 0.2869752374908488,
+      "output_current": 0.07313629346090203,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.01457084058533,
+      "converter_current": 0.061875460296302684
+    },
+    {
+      "timestamp": "2026-02-25T17:39:12.201Z",
+      "moisture": 84.27427164041973,
+      "output_voltage": 0.3029787706672675,
+      "output_current": 0.05482891280307381,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.03226318694085,
+      "converter_current": 0.07370511583895292
+    },
+    {
+      "timestamp": "2026-02-25T17:39:14.205Z",
+      "moisture": 83.76177728983954,
+      "output_voltage": 0.33791923212118197,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.915864522932941,
+      "converter_current": 0.07505199599585119
+    },
+    {
+      "timestamp": "2026-02-25T17:39:16.194Z",
+      "moisture": 83.83371956667143,
+      "output_voltage": 0.32146955851696324,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.032750719162489,
+      "converter_current": 0.0896387035845374
+    },
+    {
+      "timestamp": "2026-02-25T17:39:18.197Z",
+      "moisture": 81.93848813762891,
+      "output_voltage": 0.3021910044650597,
+      "output_current": 0.05,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.901716615058539,
+      "converter_current": 0.07843334050287758
+    },
+    {
+      "timestamp": "2026-02-25T17:39:20.202Z",
+      "moisture": 82.28224105963429,
+      "output_voltage": 0.3430917039473669,
+      "output_current": 0.05967816581546007,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.039840457940301,
+      "converter_current": 0.07709450860708306
+    },
+    {
+      "timestamp": "2026-02-25T17:39:21.998Z",
+      "moisture": 81.90183209762593,
+      "output_voltage": 0.3718524449330487,
+      "output_current": 0.07696251436103252,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.013882601271084,
+      "converter_current": 0.07495276163546695
+    },
+    {
+      "timestamp": "2026-02-25T17:39:23.997Z",
+      "moisture": 81.97402971327567,
+      "output_voltage": 0.42098073984669043,
+      "output_current": 0.07756377615434634,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.919225702275961,
+      "converter_current": 0.06444987394041157
+    },
+    {
+      "timestamp": "2026-02-25T17:39:25.998Z",
+      "moisture": 82.73483507811879,
+      "output_voltage": 0.4532738368812148,
+      "output_current": 0.06607815895235009,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.067107492917983,
+      "converter_current": 0.059719450653783125
+    },
+    {
+      "timestamp": "2026-02-25T17:39:28.190Z",
+      "moisture": 85.00332852925837,
+      "output_voltage": 0.4077883720268857,
+      "output_current": 0.06060535947611675,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.970969395585189,
+      "converter_current": 0.07044159508136766
+    },
+    {
+      "timestamp": "2026-02-25T17:39:30.191Z",
+      "moisture": 84.3576343166153,
+      "output_voltage": 0.44926898998526665,
+      "output_current": 0.07522518968271497,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.969585000908297,
+      "converter_current": 0.07223307864349766
+    },
+    {
+      "timestamp": "2026-02-25T17:39:32.197Z",
+      "moisture": 86.19050637665256,
+      "output_voltage": 0.4093881098062,
+      "output_current": 0.09256545706176929,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.987444440904888,
+      "converter_current": 0.06167359573502379
+    },
+    {
+      "timestamp": "2026-02-25T17:39:34.197Z",
+      "moisture": 85.43244382015075,
+      "output_voltage": 0.38515357934808575,
+      "output_current": 0.09531379498022703,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0318225956857106,
+      "converter_current": 0.06090800521448018
+    },
+    {
+      "timestamp": "2026-02-25T17:39:36.198Z",
+      "moisture": 83.63805073410124,
+      "output_voltage": 0.4005615228012979,
+      "output_current": 0.11365328807575764,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.993307734837944,
+      "converter_current": 0.055473785309758494
+    },
+    {
+      "timestamp": "2026-02-25T17:39:38.191Z",
+      "moisture": 83.64485499217385,
+      "output_voltage": 0.3564001180876112,
+      "output_current": 0.132963389487475,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.948210688084363,
+      "converter_current": 0.05620006796245132
+    },
+    {
+      "timestamp": "2026-02-25T17:39:40.200Z",
+      "moisture": 84.01548332650925,
+      "output_voltage": 0.3661245272529234,
+      "output_current": 0.14795747515270663,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.916793996223291,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:39:42.199Z",
+      "moisture": 82.36718010393804,
+      "output_voltage": 0.4160996243429377,
+      "output_current": 0.1712886591627499,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.985977396982385,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:39:44.204Z",
+      "moisture": 79.98233093866388,
+      "output_voltage": 0.4084383894067947,
+      "output_current": 0.15320188774923035,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.925325308686598,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:39:46.001Z",
+      "moisture": 81.02790587752511,
+      "output_voltage": 0.42856235074844456,
+      "output_current": 0.15677345516058333,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.95447114449495,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:39:48.201Z",
+      "moisture": 80.22685370528558,
+      "output_voltage": 0.438044658956396,
+      "output_current": 0.1620970460106751,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.9989434359253755,
+      "converter_current": 0.06342451366710292
+    },
+    {
+      "timestamp": "2026-02-25T17:39:50.208Z",
+      "moisture": 81.24141789127324,
+      "output_voltage": 0.47367864736807663,
+      "output_current": 0.14349726927472609,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.056396417675737,
+      "converter_current": 0.07195931750813164
+    },
+    {
+      "timestamp": "2026-02-25T17:39:52.202Z",
+      "moisture": 80.48812387034046,
+      "output_voltage": 0.4587010584944492,
+      "output_current": 0.13208847100186688,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.9194940809909316,
+      "converter_current": 0.08670604769649579
+    },
+    {
+      "timestamp": "2026-02-25T17:39:54.189Z",
+      "moisture": 78.43346352190272,
+      "output_voltage": 0.448639777187212,
+      "output_current": 0.12037041960910222,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.977968913497939,
+      "converter_current": 0.09004802552491128
+    },
+    {
+      "timestamp": "2026-02-25T17:39:56.204Z",
+      "moisture": 80.14016453647669,
+      "output_voltage": 0.41999321853828353,
+      "output_current": 0.1314009645479467,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.090018355652395,
+      "converter_current": 0.09911856806552369
+    },
+    {
+      "timestamp": "2026-02-25T17:39:58.202Z",
+      "moisture": 81.56896831815284,
+      "output_voltage": 0.39710143785749247,
+      "output_current": 0.1208737935014295,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.999791942609457,
+      "converter_current": 0.11328533733804017
+    },
+    {
+      "timestamp": "2026-02-25T17:40:00.200Z",
+      "moisture": 81.97633332806943,
+      "output_voltage": 0.43784311415717314,
+      "output_current": 0.11140908374067789,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.9674713359779386,
+      "converter_current": 0.12803156421145112
+    },
+    {
+      "timestamp": "2026-02-25T17:40:02.204Z",
+      "moisture": 81.28083651169206,
+      "output_voltage": 0.42179846129258897,
+      "output_current": 0.1262382947100758,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.066606385284766,
+      "converter_current": 0.11544025957387251
+    },
+    {
+      "timestamp": "2026-02-25T17:40:04.196Z",
+      "moisture": 79.32575937148648,
+      "output_voltage": 0.385854001545363,
+      "output_current": 0.12115145173711514,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.014880438616007,
+      "converter_current": 0.10506981963292035
+    },
+    {
+      "timestamp": "2026-02-25T17:40:06.202Z",
+      "moisture": 79.36222425006835,
+      "output_voltage": 0.37345138824073226,
+      "output_current": 0.11936175427266822,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.926522260076031,
+      "converter_current": 0.10243034444326923
+    },
+    {
+      "timestamp": "2026-02-25T17:40:08.199Z",
+      "moisture": 78.26677018909596,
+      "output_voltage": 0.3346851733522802,
+      "output_current": 0.14435458767244141,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.097643044573275,
+      "converter_current": 0.0982131586049736
+    },
+    {
+      "timestamp": "2026-02-25T17:40:10.190Z",
+      "moisture": 77.09523606477143,
+      "output_voltage": 0.3670623900796198,
+      "output_current": 0.12924504054423747,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.942008705950956,
+      "converter_current": 0.08397552111174657
+    },
+    {
+      "timestamp": "2026-02-25T17:40:12.199Z",
+      "moisture": 78.84634180106553,
+      "output_voltage": 0.34473515296877283,
+      "output_current": 0.13135410968164496,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.071519281674749,
+      "converter_current": 0.06916605564152206
+    },
+    {
+      "timestamp": "2026-02-25T17:40:14.204Z",
+      "moisture": 77.81411724522091,
+      "output_voltage": 0.38917755308452545,
+      "output_current": 0.14641050204487258,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.082110591772133,
+      "converter_current": 0.07286280389521523
+    },
+    {
+      "timestamp": "2026-02-25T17:40:16.197Z",
+      "moisture": 77.24189958922824,
+      "output_voltage": 0.4285651022616125,
+      "output_current": 0.14175068798935528,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.099377404503669,
+      "converter_current": 0.06290979047920088
+    },
+    {
+      "timestamp": "2026-02-25T17:40:18.191Z",
+      "moisture": 75.5821695104675,
+      "output_voltage": 0.3816236553646284,
+      "output_current": 0.1546260478027288,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.959427822584493,
+      "converter_current": 0.06856339084274317
+    },
+    {
+      "timestamp": "2026-02-25T17:40:20.199Z",
+      "moisture": 76.29692775554543,
+      "output_voltage": 0.34420122729785574,
+      "output_current": 0.15957998126262446,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.901505082148148,
+      "converter_current": 0.06003614300516942
+    },
+    {
+      "timestamp": "2026-02-25T17:40:22.197Z",
+      "moisture": 75.97079936215206,
+      "output_voltage": 0.30371037649769694,
+      "output_current": 0.15260494541184474,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.962199879765033,
+      "converter_current": 0.07093834921642952
+    },
+    {
+      "timestamp": "2026-02-25T17:40:24.189Z",
+      "moisture": 77.470708148345,
+      "output_voltage": 0.25705101536008557,
+      "output_current": 0.15871137186276676,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.967786067821332,
+      "converter_current": 0.060110743186350304
+    },
+    {
+      "timestamp": "2026-02-25T17:40:26.197Z",
+      "moisture": 79.89127158233762,
+      "output_voltage": 0.21625199140291906,
+      "output_current": 0.1358602856269282,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.96821149101121,
+      "converter_current": 0.07093498899788699
+    },
+    {
+      "timestamp": "2026-02-25T17:40:28.201Z",
+      "moisture": 77.7029833223295,
+      "output_voltage": 0.25749336574626636,
+      "output_current": 0.11855633456573103,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.05270586139609,
+      "converter_current": 0.05993615381897076
+    },
+    {
+      "timestamp": "2026-02-25T17:40:30.198Z",
+      "moisture": 75.8378942379037,
+      "output_voltage": 0.22826226109833597,
+      "output_current": 0.11852131931592876,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.993378978734577,
+      "converter_current": 0.05973008630651904
+    },
+    {
+      "timestamp": "2026-02-25T17:40:32.197Z",
+      "moisture": 76.32558614527721,
+      "output_voltage": 0.1878376160710086,
+      "output_current": 0.1030407633674491,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.059268066649018,
+      "converter_current": 0.058753066817469536
+    },
+    {
+      "timestamp": "2026-02-25T17:40:34.202Z",
+      "moisture": 78.44503332660791,
+      "output_voltage": 0.17424138859049595,
+      "output_current": 0.10768148653785417,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.908015364472975,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:40:36.194Z",
+      "moisture": 77.60217801450186,
+      "output_voltage": 0.2016150558259732,
+      "output_current": 0.08743352967481394,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.07921307637731,
+      "converter_current": 0.052536423475205624
+    },
+    {
+      "timestamp": "2026-02-25T17:40:38.189Z",
+      "moisture": 75.73159252302793,
+      "output_voltage": 0.17672066286270963,
+      "output_current": 0.08823117030980886,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.071427133608475,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:40:40.200Z",
+      "moisture": 78.1425249814729,
+      "output_voltage": 0.16952909726691298,
+      "output_current": 0.0663917753023095,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.91482447229858,
+      "converter_current": 0.06378834235704246
+    },
+    {
+      "timestamp": "2026-02-25T17:40:42.202Z",
+      "moisture": 78.32109300578759,
+      "output_voltage": 0.21909873396235516,
+      "output_current": 0.08305885901322368,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.090694877472885,
+      "converter_current": 0.055859239388861615
+    },
+    {
+      "timestamp": "2026-02-25T17:40:44.191Z",
+      "moisture": 79.39483759787193,
+      "output_voltage": 0.26437896965487084,
+      "output_current": 0.10343991434996405,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0358711889338466,
+      "converter_current": 0.056191760990412044
+    },
+    {
+      "timestamp": "2026-02-25T17:40:46.199Z",
+      "moisture": 78.56992748195144,
+      "output_voltage": 0.2675832005794663,
+      "output_current": 0.1071960161238564,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.043486086710378,
+      "converter_current": 0.06459477095570805
+    },
+    {
+      "timestamp": "2026-02-25T17:41:46.206Z",
+      "moisture": 76.37473699155115,
+      "output_voltage": 0.2949524501099372,
+      "output_current": 0.12988992577567596,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.026173986832604,
+      "converter_current": 0.050528846030251005
+    },
+    {
+      "timestamp": "2026-02-25T17:42:46.201Z",
+      "moisture": 77.67092128767828,
+      "output_voltage": 0.28374150369308015,
+      "output_current": 0.15192863779707436,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.900772489924281,
+      "converter_current": 0.05040052399329105
+    },
+    {
+      "timestamp": "2026-02-25T17:43:29.575Z",
+      "moisture": 79.98206437750564,
+      "output_voltage": 0.26195906072201125,
+      "output_current": 0.13219703657574203,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.923334200597223,
+      "converter_current": 0.06445769154977168
+    },
+    {
+      "timestamp": "2026-02-25T17:43:30.015Z",
+      "moisture": 77.58251008543199,
+      "output_voltage": 0.25155556579175004,
+      "output_current": 0.11305860201111152,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.097947300039339,
+      "converter_current": 0.06911972582736214
+    },
+    {
+      "timestamp": "2026-02-25T17:43:32.001Z",
+      "moisture": 79.60628193080055,
+      "output_voltage": 0.27577810657003127,
+      "output_current": 0.12717876097935085,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.94054358654412,
+      "converter_current": 0.0695311211485712
+    },
+    {
+      "timestamp": "2026-02-25T17:43:33.996Z",
+      "moisture": 77.97496336748044,
+      "output_voltage": 0.24622930190471012,
+      "output_current": 0.10577140138023278,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.017831532743386,
+      "converter_current": 0.0657767575752807
+    },
+    {
+      "timestamp": "2026-02-25T17:43:36.795Z",
+      "moisture": 76.34214055322981,
+      "output_voltage": 0.2842934786281457,
+      "output_current": 0.08910294402276771,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.962264931613549,
+      "converter_current": 0.05685261666502874
+    },
+    {
+      "timestamp": "2026-02-25T17:43:38.791Z",
+      "moisture": 78.66527899374493,
+      "output_voltage": 0.2554664545214794,
+      "output_current": 0.11302588945938197,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0548471222149765,
+      "converter_current": 0.06767017975217499
+    },
+    {
+      "timestamp": "2026-02-25T17:43:40.794Z",
+      "moisture": 78.98617522550633,
+      "output_voltage": 0.2814183592461748,
+      "output_current": 0.12516594250818616,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.073866287134066,
+      "converter_current": 0.07455491981386869
+    },
+    {
+      "timestamp": "2026-02-25T17:43:42.788Z",
+      "moisture": 79.79503576718649,
+      "output_voltage": 0.26245936583311913,
+      "output_current": 0.13059197678917756,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.970593728021514,
+      "converter_current": 0.07545709431299662
+    },
+    {
+      "timestamp": "2026-02-25T17:43:44.800Z",
+      "moisture": 80.34110984398878,
+      "output_voltage": 0.26781924878762514,
+      "output_current": 0.10592781971796844,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.996269106047713,
+      "converter_current": 0.07979408278508487
+    },
+    {
+      "timestamp": "2026-02-25T17:43:46.800Z",
+      "moisture": 80.45607251645363,
+      "output_voltage": 0.28630331147476024,
+      "output_current": 0.11444072498472024,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.090234946392439,
+      "converter_current": 0.08334499769788493
+    },
+    {
+      "timestamp": "2026-02-25T17:43:48.794Z",
+      "moisture": 79.66906543996176,
+      "output_voltage": 0.24125320030951353,
+      "output_current": 0.10317571006490364,
+      "duty_cycle": 0.7,
+      "converter_voltage": 4.985843447511534,
+      "converter_current": 0.09033992544709418
+    },
+    {
+      "timestamp": "2026-02-25T17:43:50.793Z",
+      "moisture": 80.13070535543808,
+      "output_voltage": 0.2770801571464035,
+      "output_current": 0.09714457340885918,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.0289119988363105,
+      "converter_current": 0.08531019906070553
+    },
+    {
+      "timestamp": "2026-02-25T17:43:52.789Z",
+      "moisture": 81.05522726185686,
+      "output_voltage": 0.2658378938234973,
+      "output_current": 0.0739302497132537,
+      "duty_cycle": 0.7,
+      "converter_voltage": 5.028211827390087,
+      "converter_current": 0.07563419111855264
+    },
+    {
+      "timestamp": "2026-02-25T17:43:54.791Z",
+      "moisture": 82.62608134734894,
+      "output_voltage": 0.28831911201601873,
+      "output_current": 0.059074199411492126,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.983811304080028,
+      "converter_current": 0.07617636519383587
+    },
+    {
+      "timestamp": "2026-02-25T17:43:56.788Z",
+      "moisture": 81.90164989654896,
+      "output_voltage": 0.30240544764701593,
+      "output_current": 0.05,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.971914122160987,
+      "converter_current": 0.06468618722055086
+    },
+    {
+      "timestamp": "2026-02-25T17:43:58.800Z",
+      "moisture": 83.95394609387888,
+      "output_voltage": 0.3196939220427109,
+      "output_current": 0.06053709948055062,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.950433810916424,
+      "converter_current": 0.053247409482124
+    },
+    {
+      "timestamp": "2026-02-25T17:44:00.800Z",
+      "moisture": 85.61945397408314,
+      "output_voltage": 0.3099402736709421,
+      "output_current": 0.07355815995381863,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.95002257578675,
+      "converter_current": 0.0650690111100217
+    },
+    {
+      "timestamp": "2026-02-25T17:44:02.788Z",
+      "moisture": 84.75845651481707,
+      "output_voltage": 0.28260326556419924,
+      "output_current": 0.09331480223553085,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.0842590619785994,
+      "converter_current": 0.07601655744849789
+    },
+    {
+      "timestamp": "2026-02-25T17:44:04.803Z",
+      "moisture": 82.60886337215472,
+      "output_voltage": 0.23411867563543168,
+      "output_current": 0.07489438732353829,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.949282267443091,
+      "converter_current": 0.06862695491247767
+    },
+    {
+      "timestamp": "2026-02-25T17:44:06.791Z",
+      "moisture": 81.79022407217845,
+      "output_voltage": 0.22445977208274087,
+      "output_current": 0.06233615393226159,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.935558163138106,
+      "converter_current": 0.06771975463254208
+    },
+    {
+      "timestamp": "2026-02-25T17:44:08.794Z",
+      "moisture": 81.97596040674668,
+      "output_voltage": 0.22227263382941367,
+      "output_current": 0.08185359390944007,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.043551830780088,
+      "converter_current": 0.053678309477332556
+    },
+    {
+      "timestamp": "2026-02-25T17:44:11.203Z",
+      "moisture": 82.29662337453745,
+      "output_voltage": 0.24873103264030352,
+      "output_current": 0.06912938761652515,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.9168993451399885,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:44:13.190Z",
+      "moisture": 82.6951047863432,
+      "output_voltage": 0.2209415703915895,
+      "output_current": 0.0834314589291644,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.904759501662204,
+      "converter_current": 0.06430130317540009
+    },
+    {
+      "timestamp": "2026-02-25T17:44:15.210Z",
+      "moisture": 80.4629382242521,
+      "output_voltage": 0.23322723696911296,
+      "output_current": 0.09509145163583815,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.989716823966249,
+      "converter_current": 0.05774833219004907
+    },
+    {
+      "timestamp": "2026-02-25T17:44:17.204Z",
+      "moisture": 80.13009833530737,
+      "output_voltage": 0.23440804846987512,
+      "output_current": 0.08792650670921506,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.963371623427124,
+      "converter_current": 0.056519628330880034
+    },
+    {
+      "timestamp": "2026-02-25T17:44:19.196Z",
+      "moisture": 82.03343484426759,
+      "output_voltage": 0.2693764520781143,
+      "output_current": 0.08820096061656196,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.00044108022162,
+      "converter_current": 0.064661512023267
+    },
+    {
+      "timestamp": "2026-02-25T17:44:21.189Z",
+      "moisture": 84.18283893579357,
+      "output_voltage": 0.24253948536558126,
+      "output_current": 0.092120790075424,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.0408189322225425,
+      "converter_current": 0.05885058998749777
+    },
+    {
+      "timestamp": "2026-02-25T17:44:23.195Z",
+      "moisture": 83.57264747364854,
+      "output_voltage": 0.21549178066582322,
+      "output_current": 0.0825354755734957,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.09994000305969,
+      "converter_current": 0.06325458078214866
+    },
+    {
+      "timestamp": "2026-02-25T17:44:25.193Z",
+      "moisture": 84.91050091566137,
+      "output_voltage": 0.24830235776804033,
+      "output_current": 0.07294818379190009,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.068837053053647,
+      "converter_current": 0.06774947382099238
+    },
+    {
+      "timestamp": "2026-02-25T17:44:27.189Z",
+      "moisture": 83.11254788582833,
+      "output_voltage": 0.2708888731496182,
+      "output_current": 0.08268986662502406,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.9550786568503025,
+      "converter_current": 0.0670009964521663
+    },
+    {
+      "timestamp": "2026-02-25T17:44:29.202Z",
+      "moisture": 83.36335272873217,
+      "output_voltage": 0.2248915992023613,
+      "output_current": 0.06555619964686048,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.984155375674048,
+      "converter_current": 0.0643281972245562
+    },
+    {
+      "timestamp": "2026-02-25T17:44:31.200Z",
+      "moisture": 83.67194358900822,
+      "output_voltage": 0.2643560611911413,
+      "output_current": 0.0843046303034217,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.953141558077162,
+      "converter_current": 0.0735516285728588
+    },
+    {
+      "timestamp": "2026-02-25T17:44:33.197Z",
+      "moisture": 85.5238469856135,
+      "output_voltage": 0.22532977755285113,
+      "output_current": 0.09082396813203669,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.075841101668438,
+      "converter_current": 0.07595703659233777
+    },
+    {
+      "timestamp": "2026-02-25T17:44:35.201Z",
+      "moisture": 87.10149529496766,
+      "output_voltage": 0.24593546015784074,
+      "output_current": 0.08827698470907512,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.0563274396746225,
+      "converter_current": 0.07638512868035427
+    },
+    {
+      "timestamp": "2026-02-25T17:44:37.191Z",
+      "moisture": 88.01182326303248,
+      "output_voltage": 0.21793237649707647,
+      "output_current": 0.09315434967456722,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.09841781531537,
+      "converter_current": 0.0829371495538763
+    },
+    {
+      "timestamp": "2026-02-25T17:44:39.197Z",
+      "moisture": 85.94755727327532,
+      "output_voltage": 0.23656084328236518,
+      "output_current": 0.09649655591264805,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.004502242378561,
+      "converter_current": 0.06996482812140402
+    },
+    {
+      "timestamp": "2026-02-25T17:44:41.200Z",
+      "moisture": 87.2581682483721,
+      "output_voltage": 0.24865220932750529,
+      "output_current": 0.09658298780760383,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.002713146618225,
+      "converter_current": 0.07640736797087337
+    },
+    {
+      "timestamp": "2026-02-25T17:44:43.195Z",
+      "moisture": 86.57686236821137,
+      "output_voltage": 0.29122688950968856,
+      "output_current": 0.10964142044704116,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.062234422709528,
+      "converter_current": 0.08710505405954275
+    },
+    {
+      "timestamp": "2026-02-25T17:44:45.197Z",
+      "moisture": 84.39405207298522,
+      "output_voltage": 0.25739930909465,
+      "output_current": 0.12109728547629081,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.094272653329692,
+      "converter_current": 0.08446419458623725
+    },
+    {
+      "timestamp": "2026-02-25T17:44:47.203Z",
+      "moisture": 82.3824951702584,
+      "output_voltage": 0.20988586540491333,
+      "output_current": 0.12547886187070867,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.9154031399192135,
+      "converter_current": 0.07991690210201186
+    },
+    {
+      "timestamp": "2026-02-25T17:44:49.193Z",
+      "moisture": 83.09876414499128,
+      "output_voltage": 0.16386725263290935,
+      "output_current": 0.1255721263504258,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.092693173599748,
+      "converter_current": 0.09026504215786532
+    },
+    {
+      "timestamp": "2026-02-25T17:44:51.211Z",
+      "moisture": 81.85217021229782,
+      "output_voltage": 0.14290850502170452,
+      "output_current": 0.12695863500867255,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.048421202668358,
+      "converter_current": 0.091313759760022
+    },
+    {
+      "timestamp": "2026-02-25T17:44:53.193Z",
+      "moisture": 79.75087469961917,
+      "output_voltage": 0.1762787648898813,
+      "output_current": 0.15104030164315244,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.9402282265350355,
+      "converter_current": 0.09369198280219238
+    },
+    {
+      "timestamp": "2026-02-25T17:44:55.197Z",
+      "moisture": 81.62110243736049,
+      "output_voltage": 0.15836121647510898,
+      "output_current": 0.15474248394445025,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.928308913569042,
+      "converter_current": 0.0891465752833919
+    },
+    {
+      "timestamp": "2026-02-25T17:44:57.193Z",
+      "moisture": 81.7844018538734,
+      "output_voltage": 0.16063711649286339,
+      "output_current": 0.14460392016984866,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.048480879496111,
+      "converter_current": 0.08172566360680905
+    },
+    {
+      "timestamp": "2026-02-25T17:44:59.204Z",
+      "moisture": 82.72960474553078,
+      "output_voltage": 0.14985777838109787,
+      "output_current": 0.15038009475912956,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.951518385859029,
+      "converter_current": 0.07491390628258295
+    },
+    {
+      "timestamp": "2026-02-25T17:45:01.203Z",
+      "moisture": 81.03484989233789,
+      "output_voltage": 0.15356987097229913,
+      "output_current": 0.16766987316853468,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.980948071797308,
+      "converter_current": 0.07149935359276605
+    },
+    {
+      "timestamp": "2026-02-25T17:45:03.203Z",
+      "moisture": 80.99206059459742,
+      "output_voltage": 0.1077679701642713,
+      "output_current": 0.1506835529650947,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.935736228341889,
+      "converter_current": 0.058886594953981554
+    },
+    {
+      "timestamp": "2026-02-25T17:45:05.203Z",
+      "moisture": 81.96075202296565,
+      "output_voltage": 0.1,
+      "output_current": 0.1282994571014823,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.958778669825957,
+      "converter_current": 0.05749796598446221
+    },
+    {
+      "timestamp": "2026-02-25T17:45:07.197Z",
+      "moisture": 80.44075970220933,
+      "output_voltage": 0.1,
+      "output_current": 0.14718356689793666,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.954400243276403,
+      "converter_current": 0.0540274048818166
+    },
+    {
+      "timestamp": "2026-02-25T17:45:09.203Z",
+      "moisture": 82.55044035245339,
+      "output_voltage": 0.11627953237816895,
+      "output_current": 0.15228057389710464,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.030425800874126,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:45:46.205Z",
+      "moisture": 84.8474323542504,
+      "output_voltage": 0.11299730946390653,
+      "output_current": 0.16478300850328792,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.020261172806459,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:46:46.201Z",
+      "moisture": 87.10513539526228,
+      "output_voltage": 0.1,
+      "output_current": 0.1750297147225755,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.035064276162586,
+      "converter_current": 0.062434509804707806
+    },
+    {
+      "timestamp": "2026-02-25T17:47:46.203Z",
+      "moisture": 87.60709464297635,
+      "output_voltage": 0.11709574276669209,
+      "output_current": 0.15889212742172565,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.0476343924512275,
+      "converter_current": 0.05842038301805113
+    },
+    {
+      "timestamp": "2026-02-25T17:48:46.195Z",
+      "moisture": 88.01528838590805,
+      "output_voltage": 0.1,
+      "output_current": 0.17254776086525472,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.006311106916283,
+      "converter_current": 0.0715373851466201
+    },
+    {
+      "timestamp": "2026-02-25T17:49:46.195Z",
+      "moisture": 87.21556821259344,
+      "output_voltage": 0.1,
+      "output_current": 0.15338337906368055,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.037573400344101,
+      "converter_current": 0.058478076880328814
+    },
+    {
+      "timestamp": "2026-02-25T17:50:46.204Z",
+      "moisture": 86.202631337152,
+      "output_voltage": 0.11743762418909613,
+      "output_current": 0.14733141255092952,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.007128650392392,
+      "converter_current": 0.06377525468477861
+    },
+    {
+      "timestamp": "2026-02-25T17:51:46.191Z",
+      "moisture": 88.61025538675413,
+      "output_voltage": 0.1068333999596059,
+      "output_current": 0.14489737297142866,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.025781052529114,
+      "converter_current": 0.060727827911564246
+    },
+    {
+      "timestamp": "2026-02-25T17:52:38.701Z",
+      "moisture": 90.68738051536532,
+      "output_voltage": 0.1,
+      "output_current": 0.15302845672837354,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.956248994316072,
+      "converter_current": 0.05613102846616163
+    },
+    {
+      "timestamp": "2026-02-25T17:52:40.868Z",
+      "moisture": 89.75214508008546,
+      "output_voltage": 0.1,
+      "output_current": 0.16266905491756348,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.98510696363493,
+      "converter_current": 0.06224136314553533
+    },
+    {
+      "timestamp": "2026-02-25T17:52:44.843Z",
+      "moisture": 90.77571145985391,
+      "output_voltage": 0.10743163317861867,
+      "output_current": 0.17249850208551978,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.990800603239165,
+      "converter_current": 0.06538072558261832
+    },
+    {
+      "timestamp": "2026-02-25T17:52:46.188Z",
+      "moisture": 90.1883032504534,
+      "output_voltage": 0.1391258089483242,
+      "output_current": 0.17799434940299808,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.013360735411221,
+      "converter_current": 0.053961728808719335
+    },
+    {
+      "timestamp": "2026-02-25T17:52:46.836Z",
+      "moisture": 92.14217057883884,
+      "output_voltage": 0.10976522619044553,
+      "output_current": 0.19657435136805065,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.96973261113403,
+      "converter_current": 0.054134595490754084
+    },
+    {
+      "timestamp": "2026-02-25T17:52:48.853Z",
+      "moisture": 89.88364081422412,
+      "output_voltage": 0.1,
+      "output_current": 0.18923479039856128,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.001819433152612,
+      "converter_current": 0.06605982995922613
+    },
+    {
+      "timestamp": "2026-02-25T17:52:50.997Z",
+      "moisture": 88.89859786322515,
+      "output_voltage": 0.1,
+      "output_current": 0.18024926717130146,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.0210808883802605,
+      "converter_current": 0.07261064084888234
+    },
+    {
+      "timestamp": "2026-02-25T17:52:54.425Z",
+      "moisture": 87.88124099196256,
+      "output_voltage": 0.12186415549215376,
+      "output_current": 0.20274878114985428,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.961863208924843,
+      "converter_current": 0.0600891760041921
+    },
+    {
+      "timestamp": "2026-02-25T17:52:57.676Z",
+      "moisture": 86.07515258899168,
+      "output_voltage": 0.10698579229640959,
+      "output_current": 0.18445065793738316,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.047742814444598,
+      "converter_current": 0.054891780204256516
+    },
+    {
+      "timestamp": "2026-02-25T17:52:59.686Z",
+      "moisture": 87.18962494400925,
+      "output_voltage": 0.14813717301889479,
+      "output_current": 0.18430558728882285,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.016829228734405,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:53:01.684Z",
+      "moisture": 85.92383181744383,
+      "output_voltage": 0.19044986652509938,
+      "output_current": 0.19610274978384137,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.028858517554452,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:53:03.964Z",
+      "moisture": 84.05507695563401,
+      "output_voltage": 0.15907439954827668,
+      "output_current": 0.2081303156023463,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.0478545233118695,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:53:05.973Z",
+      "moisture": 84.47399637643478,
+      "output_voltage": 0.15289579270486467,
+      "output_current": 0.19017268040930935,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.017929238344186,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:53:08.569Z",
+      "moisture": 83.13639539399269,
+      "output_voltage": 0.19399821395771155,
+      "output_current": 0.21078390238675937,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 5.0812512852946385,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:53:10.566Z",
+      "moisture": 82.87281817546076,
+      "output_voltage": 0.17756838973063452,
+      "output_current": 0.2085926826218146,
+      "duty_cycle": 0.3896173400020953,
+      "converter_voltage": 4.917938642926064,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:53:14.382Z",
+      "moisture": 85.02354244382795,
+      "output_voltage": 0.20456710466510106,
+      "output_current": 0.22019130282199215,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.044622511359448,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:53:16.380Z",
+      "moisture": 83.10298715187372,
+      "output_voltage": 0.21352571597146558,
+      "output_current": 0.22166053377075137,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.907170226450897,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:53:19.196Z",
+      "moisture": 81.37206357978079,
+      "output_voltage": 0.2464480554085608,
+      "output_current": 0.23200746070268705,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.019149350397124,
+      "converter_current": 0.05365890753350641
+    },
+    {
+      "timestamp": "2026-02-25T17:53:21.201Z",
+      "moisture": 80.20343063373139,
+      "output_voltage": 0.2838992513559006,
+      "output_current": 0.21872759743726206,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.035967261894399,
+      "converter_current": 0.054069915182825425
+    },
+    {
+      "timestamp": "2026-02-25T17:53:23.197Z",
+      "moisture": 78.80189362354166,
+      "output_voltage": 0.2747115628532075,
+      "output_current": 0.20490757158811668,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.932376252879552,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:53:25.203Z",
+      "moisture": 80.00446009510925,
+      "output_voltage": 0.3243824785755781,
+      "output_current": 0.21081585138371736,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.054924193690367,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:53:27.195Z",
+      "moisture": 78.59485301724153,
+      "output_voltage": 0.3479371817980881,
+      "output_current": 0.191202254960293,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.9251154549410225,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:53:29.200Z",
+      "moisture": 79.08408349956586,
+      "output_voltage": 0.3474290143305077,
+      "output_current": 0.19563553782196175,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.9289612722649725,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:53:31.205Z",
+      "moisture": 79.0528109266879,
+      "output_voltage": 0.33376003817293604,
+      "output_current": 0.1855910849004413,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.965355068650721,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:53:33.189Z",
+      "moisture": 79.60041185266886,
+      "output_voltage": 0.2872769951713141,
+      "output_current": 0.16227505091466055,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.989021430949425,
+      "converter_current": 0.0637705846447974
+    },
+    {
+      "timestamp": "2026-02-25T17:53:35.193Z",
+      "moisture": 77.96362935983453,
+      "output_voltage": 0.2804559792855403,
+      "output_current": 0.14770443006931497,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.996914387885684,
+      "converter_current": 0.0569029291896582
+    },
+    {
+      "timestamp": "2026-02-25T17:53:37.202Z",
+      "moisture": 75.86697052140936,
+      "output_voltage": 0.25441092418327654,
+      "output_current": 0.14630356187398175,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.9190633861254645,
+      "converter_current": 0.05816359573591783
+    },
+    {
+      "timestamp": "2026-02-25T17:53:39.196Z",
+      "moisture": 77.84310259657435,
+      "output_voltage": 0.2892504555369461,
+      "output_current": 0.1650646176991715,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.953923022396134,
+      "converter_current": 0.056720942218647645
+    },
+    {
+      "timestamp": "2026-02-25T17:53:41.194Z",
+      "moisture": 78.78230462266119,
+      "output_voltage": 0.3192571629717861,
+      "output_current": 0.17540188570532292,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.076803388674538,
+      "converter_current": 0.06635024967121053
+    },
+    {
+      "timestamp": "2026-02-25T17:53:43.192Z",
+      "moisture": 80.1099283187501,
+      "output_voltage": 0.336583252596669,
+      "output_current": 0.17462074941141323,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.05046177066899,
+      "converter_current": 0.0563318613507519
+    },
+    {
+      "timestamp": "2026-02-25T17:53:45.202Z",
+      "moisture": 80.87155545669108,
+      "output_voltage": 0.3059066342405843,
+      "output_current": 0.17855243279847477,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.92756866273683,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:53:46.196Z",
+      "moisture": 78.78743643386679,
+      "output_voltage": 0.3096399811018734,
+      "output_current": 0.18318251591058454,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.057694884379241,
+      "converter_current": 0.06430355778506922
+    },
+    {
+      "timestamp": "2026-02-25T17:53:47.203Z",
+      "moisture": 76.87915211432653,
+      "output_voltage": 0.2769821287113356,
+      "output_current": 0.19659815628477617,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.038696511961863,
+      "converter_current": 0.06461596706827379
+    },
+    {
+      "timestamp": "2026-02-25T17:53:49.192Z",
+      "moisture": 79.08163717813542,
+      "output_voltage": 0.28605441932105163,
+      "output_current": 0.18898077355650666,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.023936851452852,
+      "converter_current": 0.0505977013641766
+    },
+    {
+      "timestamp": "2026-02-25T17:53:51.199Z",
+      "moisture": 78.24691988277442,
+      "output_voltage": 0.26023478843607145,
+      "output_current": 0.20317306043676348,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.916437146093314,
+      "converter_current": 0.06379679175846142
+    },
+    {
+      "timestamp": "2026-02-25T17:53:53.202Z",
+      "moisture": 80.65514012665015,
+      "output_voltage": 0.30440148427446506,
+      "output_current": 0.2276058147500394,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.954654867386902,
+      "converter_current": 0.05725044559702027
+    },
+    {
+      "timestamp": "2026-02-25T17:53:55.200Z",
+      "moisture": 78.77682495824048,
+      "output_voltage": 0.26072563579504304,
+      "output_current": 0.2066420869579345,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.995066249110721,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:53:57.190Z",
+      "moisture": 77.48745988121615,
+      "output_voltage": 0.24475035655577249,
+      "output_current": 0.21132258334383508,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.04117985855303,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:53:59.194Z",
+      "moisture": 78.8620064036109,
+      "output_voltage": 0.28494622948693454,
+      "output_current": 0.20753286143027136,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.000768994361142,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:54:01.204Z",
+      "moisture": 80.02223647124163,
+      "output_voltage": 0.3232252075555136,
+      "output_current": 0.18717775783042592,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.915255615644908,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:54:03.204Z",
+      "moisture": 82.25383292511384,
+      "output_voltage": 0.3204784344999569,
+      "output_current": 0.19890367358338687,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.906082243027001,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:54:05.189Z",
+      "moisture": 79.96181100022187,
+      "output_voltage": 0.2724074827711063,
+      "output_current": 0.18760399360675534,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.915204723331808,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:54:07.202Z",
+      "moisture": 78.58774531503177,
+      "output_voltage": 0.24925079246367376,
+      "output_current": 0.1638542337082768,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.06275917464316,
+      "converter_current": 0.053405634023813014
+    },
+    {
+      "timestamp": "2026-02-25T17:54:09.196Z",
+      "moisture": 76.2180698556121,
+      "output_voltage": 0.26284177471319425,
+      "output_current": 0.1768844909430634,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.0211621280220005,
+      "converter_current": 0.0638075213407633
+    },
+    {
+      "timestamp": "2026-02-25T17:54:11.199Z",
+      "moisture": 75.4361535225614,
+      "output_voltage": 0.29537090661583204,
+      "output_current": 0.16537760420109024,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.969521994766285,
+      "converter_current": 0.07822345030797431
+    },
+    {
+      "timestamp": "2026-02-25T17:54:13.192Z",
+      "moisture": 74.23071388442531,
+      "output_voltage": 0.3111317940804909,
+      "output_current": 0.16236824080981532,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.953636756205109,
+      "converter_current": 0.07560008311495021
+    },
+    {
+      "timestamp": "2026-02-25T17:54:15.193Z",
+      "moisture": 76.19316449967857,
+      "output_voltage": 0.3347444744404381,
+      "output_current": 0.1629800041446522,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.096018952662583,
+      "converter_current": 0.06307108220717311
+    },
+    {
+      "timestamp": "2026-02-25T17:54:46.205Z",
+      "moisture": 74.87327556611149,
+      "output_voltage": 0.35818531926148606,
+      "output_current": 0.1845468208904827,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.070131791724589,
+      "converter_current": 0.05672389740887685
+    },
+    {
+      "timestamp": "2026-02-25T17:54:46.208Z",
+      "moisture": 73.26652194313995,
+      "output_voltage": 0.35837779328013025,
+      "output_current": 0.2033256475098906,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.05517810946152,
+      "converter_current": 0.05886484632227251
+    },
+    {
+      "timestamp": "2026-02-25T17:55:46.197Z",
+      "moisture": 72.11714714185074,
+      "output_voltage": 0.35872076248120166,
+      "output_current": 0.19417476444083537,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.085465150757348,
+      "converter_current": 0.06919704944441638
+    },
+    {
+      "timestamp": "2026-02-25T17:55:46.201Z",
+      "moisture": 73.94699835800412,
+      "output_voltage": 0.32573194216730084,
+      "output_current": 0.199856025376027,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.923812715045757,
+      "converter_current": 0.05618740795116535
+    },
+    {
+      "timestamp": "2026-02-25T17:56:21.840Z",
+      "moisture": 73.33688070246107,
+      "output_voltage": 0.28149769792270934,
+      "output_current": 0.22446170047192174,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.931240292337741,
+      "converter_current": 0.052675458360678794
+    },
+    {
+      "timestamp": "2026-02-25T17:56:22.386Z",
+      "moisture": 70.99778839052034,
+      "output_voltage": 0.2574323363930845,
+      "output_current": 0.21089302162139958,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.92735660932078,
+      "converter_current": 0.0502434652869237
+    },
+    {
+      "timestamp": "2026-02-25T17:56:25.198Z",
+      "moisture": 70.70427319809545,
+      "output_voltage": 0.25761256424715273,
+      "output_current": 0.22245802320323765,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.034654369122269,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:56:27.282Z",
+      "moisture": 71.63017203487347,
+      "output_voltage": 0.23985088695494772,
+      "output_current": 0.23637286002690783,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.02376854529937,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:56:29.195Z",
+      "moisture": 72.79742010604483,
+      "output_voltage": 0.22265169851449323,
+      "output_current": 0.25641311019197555,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.002041535824489,
+      "converter_current": 0.05906504629221822
+    },
+    {
+      "timestamp": "2026-02-25T17:56:31.202Z",
+      "moisture": 73.77266891539016,
+      "output_voltage": 0.2187413004636509,
+      "output_current": 0.23706006525038467,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.950549272601739,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:56:33.190Z",
+      "moisture": 75.17988664276487,
+      "output_voltage": 0.1902044073156173,
+      "output_current": 0.2617804896741901,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.950043786357033,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:56:35.194Z",
+      "moisture": 72.75129782688587,
+      "output_voltage": 0.22203683445031253,
+      "output_current": 0.2732804453703972,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.021245788100873,
+      "converter_current": 0.05116830107047193
+    },
+    {
+      "timestamp": "2026-02-25T17:56:37.191Z",
+      "moisture": 73.77201225922316,
+      "output_voltage": 0.24317084792936716,
+      "output_current": 0.262703173759524,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.9389272166480165,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:56:39.236Z",
+      "moisture": 75.22821213257306,
+      "output_voltage": 0.22077898682299152,
+      "output_current": 0.2860370599171853,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.0351352241982354,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:56:41.202Z",
+      "moisture": 74.1047662201163,
+      "output_voltage": 0.2683719107806843,
+      "output_current": 0.2994704596070364,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.9373989838000565,
+      "converter_current": 0.05279548580891991
+    },
+    {
+      "timestamp": "2026-02-25T17:56:43.204Z",
+      "moisture": 75.38383747634172,
+      "output_voltage": 0.2706107664365544,
+      "output_current": 0.29404067989117577,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.035548407960103,
+      "converter_current": 0.06066190074205294
+    },
+    {
+      "timestamp": "2026-02-25T17:56:45.223Z",
+      "moisture": 76.729383522306,
+      "output_voltage": 0.2365922044092403,
+      "output_current": 0.27343571169332836,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.973329004990709,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:56:46.194Z",
+      "moisture": 78.25581948484019,
+      "output_voltage": 0.19243223343962398,
+      "output_current": 0.28604362591079335,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.927243779285884,
+      "converter_current": 0.05033465520296053
+    },
+    {
+      "timestamp": "2026-02-25T17:56:47.331Z",
+      "moisture": 76.88476161726943,
+      "output_voltage": 0.16322716813356222,
+      "output_current": 0.281158050224466,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.009890863244589,
+      "converter_current": 0.05560901995575218
+    },
+    {
+      "timestamp": "2026-02-25T17:56:49.429Z",
+      "moisture": 78.3105899006193,
+      "output_voltage": 0.2053265076377217,
+      "output_current": 0.28748779236088734,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.932757768244677,
+      "converter_current": 0.06333717324303566
+    },
+    {
+      "timestamp": "2026-02-25T17:56:51.202Z",
+      "moisture": 77.27184165772792,
+      "output_voltage": 0.21589026342579037,
+      "output_current": 0.28439916092545003,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.074192600494872,
+      "converter_current": 0.054362250166364284
+    },
+    {
+      "timestamp": "2026-02-25T17:56:53.200Z",
+      "moisture": 75.3394644025943,
+      "output_voltage": 0.22664448761268347,
+      "output_current": 0.27091934243913945,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.9487770467135475,
+      "converter_current": 0.06428505671552791
+    },
+    {
+      "timestamp": "2026-02-25T17:56:55.198Z",
+      "moisture": 75.2825023852506,
+      "output_voltage": 0.23486108608862352,
+      "output_current": 0.28746306600429006,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.053768480329791,
+      "converter_current": 0.05909677851164622
+    },
+    {
+      "timestamp": "2026-02-25T17:56:57.204Z",
+      "moisture": 76.43420906782005,
+      "output_voltage": 0.283392702821068,
+      "output_current": 0.27758461564342496,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.989074081491758,
+      "converter_current": 0.06916616993891314
+    },
+    {
+      "timestamp": "2026-02-25T17:56:59.192Z",
+      "moisture": 76.6203306396526,
+      "output_voltage": 0.3105903570773467,
+      "output_current": 0.3000228660969194,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.064464638173326,
+      "converter_current": 0.06890155881384023
+    },
+    {
+      "timestamp": "2026-02-25T17:57:01.204Z",
+      "moisture": 78.9788705450492,
+      "output_voltage": 0.3382555580783379,
+      "output_current": 0.2836765191925557,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.915020298366111,
+      "converter_current": 0.056623668933076444
+    },
+    {
+      "timestamp": "2026-02-25T17:57:03.195Z",
+      "moisture": 79.34558787702963,
+      "output_voltage": 0.3692914378244934,
+      "output_current": 0.3015161090679563,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.04798576024438,
+      "converter_current": 0.0653829291364967
+    },
+    {
+      "timestamp": "2026-02-25T17:57:05.193Z",
+      "moisture": 80.97774403553099,
+      "output_voltage": 0.38750723378301444,
+      "output_current": 0.2998222585540939,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.948151418968377,
+      "converter_current": 0.052598270504568646
+    },
+    {
+      "timestamp": "2026-02-25T17:57:07.192Z",
+      "moisture": 80.8417216687079,
+      "output_voltage": 0.346591488131853,
+      "output_current": 0.3061495288555333,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.0423234702120325,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:57:09.197Z",
+      "moisture": 80.52517368096895,
+      "output_voltage": 0.30469885493707394,
+      "output_current": 0.28616125657782215,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.038616865502345,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:57:11.199Z",
+      "moisture": 78.51021637378292,
+      "output_voltage": 0.2942413273749024,
+      "output_current": 0.3076421599816401,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.025548581075593,
+      "converter_current": 0.06265036577451781
+    },
+    {
+      "timestamp": "2026-02-25T17:57:13.191Z",
+      "moisture": 78.21881595779544,
+      "output_voltage": 0.3171331126021825,
+      "output_current": 0.2900876797149673,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.028404861024813,
+      "converter_current": 0.059811672739424906
+    },
+    {
+      "timestamp": "2026-02-25T17:57:15.192Z",
+      "moisture": 77.36365774349036,
+      "output_voltage": 0.3436695407912202,
+      "output_current": 0.276361145355386,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.086665107749519,
+      "converter_current": 0.05186968732165097
+    },
+    {
+      "timestamp": "2026-02-25T17:57:17.197Z",
+      "moisture": 79.56243561814219,
+      "output_voltage": 0.36285411218904906,
+      "output_current": 0.2912988236597393,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.942674930018382,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:57:19.200Z",
+      "moisture": 79.40820704155928,
+      "output_voltage": 0.32726712851435963,
+      "output_current": 0.3063345874155706,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.911898562977337,
+      "converter_current": 0.06438738068124994
+    },
+    {
+      "timestamp": "2026-02-25T17:57:21.196Z",
+      "moisture": 77.65728831150531,
+      "output_voltage": 0.2895458851970967,
+      "output_current": 0.31309763801791884,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.050515115019474,
+      "converter_current": 0.05029442651283837
+    },
+    {
+      "timestamp": "2026-02-25T17:57:23.196Z",
+      "moisture": 78.15365872787129,
+      "output_voltage": 0.31167663859690775,
+      "output_current": 0.33171244868847755,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.006596539877114,
+      "converter_current": 0.05064442558904458
+    },
+    {
+      "timestamp": "2026-02-25T17:57:46.194Z",
+      "moisture": 77.00754086895999,
+      "output_voltage": 0.33070565348551134,
+      "output_current": 0.3074219702325593,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.07138083952356,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:57:46.198Z",
+      "moisture": 78.54966827716665,
+      "output_voltage": 0.36119345774619294,
+      "output_current": 0.29002081827097836,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.068852000012184,
+      "converter_current": 0.057723943877781
+    },
+    {
+      "timestamp": "2026-02-25T17:58:02.170Z",
+      "moisture": 79.17505077554385,
+      "output_voltage": 0.37082113344374434,
+      "output_current": 0.2704922394120825,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.055915123522597,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:58:02.383Z",
+      "moisture": 78.6688407496452,
+      "output_voltage": 0.38527128873815236,
+      "output_current": 0.26141942051172357,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.97984029233938,
+      "converter_current": 0.06379225048322332
+    },
+    {
+      "timestamp": "2026-02-25T17:58:04.381Z",
+      "moisture": 78.37158755087796,
+      "output_voltage": 0.36710513802823685,
+      "output_current": 0.2512924508655545,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.080138063039129,
+      "converter_current": 0.06115649647934008
+    },
+    {
+      "timestamp": "2026-02-25T17:58:07.191Z",
+      "moisture": 77.49612577003396,
+      "output_voltage": 0.3918580353290914,
+      "output_current": 0.2709482568969346,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.9274953774574115,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:58:09.193Z",
+      "moisture": 79.49949979108779,
+      "output_voltage": 0.43527707542317745,
+      "output_current": 0.2900430453770787,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.034726992490917,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:58:11.189Z",
+      "moisture": 80.09664312065891,
+      "output_voltage": 0.4386122104745186,
+      "output_current": 0.28500367196813314,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.0157642001834,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:58:12.497Z",
+      "moisture": 81.30085809940017,
+      "output_voltage": 0.4412791179476508,
+      "output_current": 0.30045367842219817,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.984866264966592,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:58:14.378Z",
+      "moisture": 80.49715648958862,
+      "output_voltage": 0.40003810440052096,
+      "output_current": 0.2927619975999129,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.007868093706211,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:58:20.285Z",
+      "moisture": 82.7809932231348,
+      "output_voltage": 0.3501148005782006,
+      "output_current": 0.31436238769210384,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.923748420254477,
+      "converter_current": 0.06393674024472482
+    },
+    {
+      "timestamp": "2026-02-25T17:59:06.953Z",
+      "moisture": 81.51828396998778,
+      "output_voltage": 0.39637657327824827,
+      "output_current": 0.2932430485545729,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.945126768616037,
+      "converter_current": 0.06810375414289577
+    },
+    {
+      "timestamp": "2026-02-25T17:59:08.952Z",
+      "moisture": 83.53018480591993,
+      "output_voltage": 0.4230681829386138,
+      "output_current": 0.27101153039117915,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.9926071104539735,
+      "converter_current": 0.05727966517218085
+    },
+    {
+      "timestamp": "2026-02-25T17:59:10.953Z",
+      "moisture": 83.06012123776489,
+      "output_voltage": 0.400120919270036,
+      "output_current": 0.29591945232473993,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 5.0197734389021305,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:59:12.956Z",
+      "moisture": 80.84452872721909,
+      "output_voltage": 0.3697257004423852,
+      "output_current": 0.3159088704444866,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.963371646912587,
+      "converter_current": 0.05843043484785964
+    },
+    {
+      "timestamp": "2026-02-25T17:59:14.954Z",
+      "moisture": 82.20467234426661,
+      "output_voltage": 0.3661267535787363,
+      "output_current": 0.3022508865274717,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.986784103867145,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T17:59:16.948Z",
+      "moisture": 83.04581004774624,
+      "output_voltage": 0.3809091367805942,
+      "output_current": 0.2813180815966373,
+      "duty_cycle": 0.5383030005845001,
+      "converter_voltage": 4.970343468623198,
+      "converter_current": 0.05553246694514258
+    },
+    {
+      "timestamp": "2026-02-25T17:59:18.951Z",
+      "moisture": 80.89264106816603,
+      "output_voltage": 0.3484442459509591,
+      "output_current": 0.28589381493212124,
+      "duty_cycle": 0.37018010289681735,
+      "converter_voltage": 5.014229921411902,
+      "converter_current": 0.061115358652416386
+    },
+    {
+      "timestamp": "2026-02-25T17:59:20.948Z",
+      "moisture": 83.2171970560972,
+      "output_voltage": 0.32518081669766874,
+      "output_current": 0.2768597528200232,
+      "duty_cycle": 0.2819383495960008,
+      "converter_voltage": 4.901579096148523,
+      "converter_current": 0.07091856259438602
+    },
+    {
+      "timestamp": "2026-02-25T17:59:22.956Z",
+      "moisture": 83.85718431200603,
+      "output_voltage": 0.28997170141709094,
+      "output_current": 0.3010297074507826,
+      "duty_cycle": 0.7439913316065686,
+      "converter_voltage": 5.02915719703852,
+      "converter_current": 0.08524560223144921
+    },
+    {
+      "timestamp": "2026-02-25T17:59:24.952Z",
+      "moisture": 85.73027249525316,
+      "output_voltage": 0.2840944489969323,
+      "output_current": 0.3006365303226374,
+      "duty_cycle": 0.7439913316065686,
+      "converter_voltage": 5.098405836614789,
+      "converter_current": 0.07893632346752003
+    },
+    {
+      "timestamp": "2026-02-25T17:59:26.951Z",
+      "moisture": 84.12549051098468,
+      "output_voltage": 0.24533260056333894,
+      "output_current": 0.28503446621457623,
+      "duty_cycle": 0.5858671424312135,
+      "converter_voltage": 5.035836708640988,
+      "converter_current": 0.0904645025117236
+    },
+    {
+      "timestamp": "2026-02-25T17:59:28.954Z",
+      "moisture": 85.09545179228384,
+      "output_voltage": 0.22586845486306362,
+      "output_current": 0.2846791599858293,
+      "duty_cycle": 0.5858671424312135,
+      "converter_voltage": 4.97002416640905,
+      "converter_current": 0.08024159208281718
+    },
+    {
+      "timestamp": "2026-02-25T17:59:30.951Z",
+      "moisture": 82.66746579535481,
+      "output_voltage": 0.1870534121049961,
+      "output_current": 0.3091222373323941,
+      "duty_cycle": 0.5,
+      "converter_voltage": 4.9168919313799035,
+      "converter_current": 0.09317804453589996
+    },
+    {
+      "timestamp": "2026-02-25T17:59:32.957Z",
+      "moisture": 81.75301783869985,
+      "output_voltage": 0.15646888078073468,
+      "output_current": 0.29419093004382446,
+      "duty_cycle": 0.5,
+      "converter_voltage": 4.908089066333018,
+      "converter_current": 0.09800354442692878
+    },
+    {
+      "timestamp": "2026-02-25T17:59:34.953Z",
+      "moisture": 81.53815194075945,
+      "output_voltage": 0.18893767724621208,
+      "output_current": 0.3165658361886301,
+      "duty_cycle": 0.5,
+      "converter_voltage": 5.091499872930311,
+      "converter_current": 0.11167666260153689
+    },
+    {
+      "timestamp": "2026-02-25T17:59:36.947Z",
+      "moisture": 80.33343017117501,
+      "output_voltage": 0.16631105005311245,
+      "output_current": 0.2920552262424932,
+      "duty_cycle": 0.1594163342318012,
+      "converter_voltage": 4.938063680023531,
+      "converter_current": 0.10221588596920246
+    },
+    {
+      "timestamp": "2026-02-25T17:59:38.951Z",
+      "moisture": 81.6478948964747,
+      "output_voltage": 0.14618085237244557,
+      "output_current": 0.2906611807010215,
+      "duty_cycle": 0.8848110984809009,
+      "converter_voltage": 4.967014083398868,
+      "converter_current": 0.11246051527459822
+    },
+    {
+      "timestamp": "2026-02-25T17:59:40.951Z",
+      "moisture": 82.06964609211208,
+      "output_voltage": 0.1484583789652837,
+      "output_current": 0.3152766766858052,
+      "duty_cycle": 0.7449113076446826,
+      "converter_voltage": 4.947519952716526,
+      "converter_current": 0.09910597111211802
+    },
+    {
+      "timestamp": "2026-02-25T17:59:42.948Z",
+      "moisture": 82.66620911730904,
+      "output_voltage": 0.1103132726257631,
+      "output_current": 0.301717858152574,
+      "duty_cycle": 0.902737536452102,
+      "converter_voltage": 5.001666013051339,
+      "converter_current": 0.0923371519979403
+    },
+    {
+      "timestamp": "2026-02-25T17:59:44.946Z",
+      "moisture": 83.01416573606595,
+      "output_voltage": 0.1,
+      "output_current": 0.2913984575431713,
+      "duty_cycle": 0.12,
+      "converter_voltage": 5.046328400466482,
+      "converter_current": 0.10484394253447085
+    },
+    {
+      "timestamp": "2026-02-25T17:59:46.953Z",
+      "moisture": 82.83913976768898,
+      "output_voltage": 0.1012064590421705,
+      "output_current": 0.2877114429494674,
+      "duty_cycle": 0.12,
+      "converter_voltage": 5.046063311863509,
+      "converter_current": 0.09885046282807147
+    },
+    {
+      "timestamp": "2026-02-25T17:59:48.952Z",
+      "moisture": 83.73477725559273,
+      "output_voltage": 0.1,
+      "output_current": 0.28196934310941335,
+      "duty_cycle": 0.12,
+      "converter_voltage": 5.024435942186428,
+      "converter_current": 0.10117998793152513
+    },
+    {
+      "timestamp": "2026-02-25T17:59:50.951Z",
+      "moisture": 82.23846001743804,
+      "output_voltage": 0.1,
+      "output_current": 0.27204417487964017,
+      "duty_cycle": 1,
+      "converter_voltage": 5.034042180936703,
+      "converter_current": 0.0962007090100866
+    },
+    {
+      "timestamp": "2026-02-25T17:59:52.953Z",
+      "moisture": 82.65491136370714,
+      "output_voltage": 0.14088168332678186,
+      "output_current": 0.29493733268581535,
+      "duty_cycle": 1,
+      "converter_voltage": 5.003383030909115,
+      "converter_current": 0.09096295252012289
+    },
+    {
+      "timestamp": "2026-02-25T18:00:04.200Z",
+      "moisture": 81.66987463512706,
+      "output_voltage": 0.16968220471752127,
+      "output_current": 0.27834129961502846,
+      "duty_cycle": 1,
+      "converter_voltage": 4.987824882831612,
+      "converter_current": 0.09048525870120597
+    },
+    {
+      "timestamp": "2026-02-25T18:00:06.191Z",
+      "moisture": 82.0067485267149,
+      "output_voltage": 0.1553182803925613,
+      "output_current": 0.2559210111600128,
+      "duty_cycle": 1,
+      "converter_voltage": 4.924961570574239,
+      "converter_current": 0.087629882490106
+    },
+    {
+      "timestamp": "2026-02-25T18:00:08.204Z",
+      "moisture": 80.60430681736268,
+      "output_voltage": 0.1480481850321449,
+      "output_current": 0.2782907813034834,
+      "duty_cycle": 1,
+      "converter_voltage": 4.9901391964913175,
+      "converter_current": 0.09110306460991753
+    },
+    {
+      "timestamp": "2026-02-25T18:00:10.201Z",
+      "moisture": 80.03222116780267,
+      "output_voltage": 0.18349642801982097,
+      "output_current": 0.2731977066646676,
+      "duty_cycle": 1,
+      "converter_voltage": 5.099613052683095,
+      "converter_current": 0.09555815740713279
+    },
+    {
+      "timestamp": "2026-02-25T18:00:12.192Z",
+      "moisture": 80.53199285239104,
+      "output_voltage": 0.19528691378101376,
+      "output_current": 0.28876429877039345,
+      "duty_cycle": 1,
+      "converter_voltage": 4.991002253247922,
+      "converter_current": 0.09499792531739047
+    },
+    {
+      "timestamp": "2026-02-25T18:00:14.201Z",
+      "moisture": 78.21252043536606,
+      "output_voltage": 0.1646401159318044,
+      "output_current": 0.3014346963522695,
+      "duty_cycle": 1,
+      "converter_voltage": 4.965002385005762,
+      "converter_current": 0.09806111901407588
+    },
+    {
+      "timestamp": "2026-02-25T18:00:16.201Z",
+      "moisture": 78.72776821303525,
+      "output_voltage": 0.14580332335114427,
+      "output_current": 0.319132686647535,
+      "duty_cycle": 1,
+      "converter_voltage": 4.977671026270204,
+      "converter_current": 0.09350727126576673
+    },
+    {
+      "timestamp": "2026-02-25T18:00:18.202Z",
+      "moisture": 79.50087897030357,
+      "output_voltage": 0.12098278989871776,
+      "output_current": 0.3074674594683703,
+      "duty_cycle": 1,
+      "converter_voltage": 4.927807382460862,
+      "converter_current": 0.09662370484813233
+    },
+    {
+      "timestamp": "2026-02-25T18:00:20.202Z",
+      "moisture": 81.08282642454262,
+      "output_voltage": 0.10866174884514758,
+      "output_current": 0.3203588143119487,
+      "duty_cycle": 1,
+      "converter_voltage": 4.996801468131176,
+      "converter_current": 0.09395830010529961
+    },
+    {
+      "timestamp": "2026-02-25T18:00:22.198Z",
+      "moisture": 81.09423926627592,
+      "output_voltage": 0.1,
+      "output_current": 0.3012458397812611,
+      "duty_cycle": 1,
+      "converter_voltage": 5.019064185249616,
+      "converter_current": 0.0833055480805134
+    },
+    {
+      "timestamp": "2026-02-25T18:00:24.202Z",
+      "moisture": 80.38570985440984,
+      "output_voltage": 0.1,
+      "output_current": 0.30904300715707084,
+      "duty_cycle": 1,
+      "converter_voltage": 4.964741720786665,
+      "converter_current": 0.07687488307040828
+    },
+    {
+      "timestamp": "2026-02-25T18:00:26.195Z",
+      "moisture": 78.79539547107191,
+      "output_voltage": 0.1,
+      "output_current": 0.29305129017072923,
+      "duty_cycle": 1,
+      "converter_voltage": 4.939036274536242,
+      "converter_current": 0.08428741311440308
+    },
+    {
+      "timestamp": "2026-02-25T18:00:28.194Z",
+      "moisture": 80.36815186161093,
+      "output_voltage": 0.13483317750123497,
+      "output_current": 0.29191734429790406,
+      "duty_cycle": 1,
+      "converter_voltage": 5.0741454718614,
+      "converter_current": 0.09551701573936046
+    },
+    {
+      "timestamp": "2026-02-25T18:00:30.193Z",
+      "moisture": 80.29900957320977,
+      "output_voltage": 0.17286686868871368,
+      "output_current": 0.2771497550942735,
+      "duty_cycle": 1,
+      "converter_voltage": 5.006592330085676,
+      "converter_current": 0.10507678213111857
+    },
+    {
+      "timestamp": "2026-02-25T18:00:32.194Z",
+      "moisture": 82.50199108145667,
+      "output_voltage": 0.15663196374942495,
+      "output_current": 0.27070634201127314,
+      "duty_cycle": 1,
+      "converter_voltage": 4.910052402660979,
+      "converter_current": 0.09646717155878819
+    },
+    {
+      "timestamp": "2026-02-25T18:00:34.189Z",
+      "moisture": 82.15911138596796,
+      "output_voltage": 0.16722400435026544,
+      "output_current": 0.26617877686681496,
+      "duty_cycle": 1,
+      "converter_voltage": 5.06872814038819,
+      "converter_current": 0.08848966153082753
+    },
+    {
+      "timestamp": "2026-02-25T18:00:36.207Z",
+      "moisture": 81.28841314142338,
+      "output_voltage": 0.20371785065504988,
+      "output_current": 0.24951245179389786,
+      "duty_cycle": 1,
+      "converter_voltage": 4.934727093177438,
+      "converter_current": 0.07659901093873618
+    },
+    {
+      "timestamp": "2026-02-25T18:00:38.194Z",
+      "moisture": 81.89495636283583,
+      "output_voltage": 0.24424918057129658,
+      "output_current": 0.23697148717527627,
+      "duty_cycle": 1,
+      "converter_voltage": 4.9403852205468235,
+      "converter_current": 0.06316123319766012
+    },
+    {
+      "timestamp": "2026-02-25T18:00:40.198Z",
+      "moisture": 80.04322430213331,
+      "output_voltage": 0.2468601819098608,
+      "output_current": 0.25539707385024873,
+      "duty_cycle": 1,
+      "converter_voltage": 4.923237854733937,
+      "converter_current": 0.06453823739857996
+    },
+    {
+      "timestamp": "2026-02-25T18:00:42.203Z",
+      "moisture": 77.77399120406945,
+      "output_voltage": 0.2601383817321887,
+      "output_current": 0.25913771367260763,
+      "duty_cycle": 1,
+      "converter_voltage": 5.035426559997865,
+      "converter_current": 0.055895108641950554
+    },
+    {
+      "timestamp": "2026-02-25T18:00:44.191Z",
+      "moisture": 76.32415034976464,
+      "output_voltage": 0.2578378030922977,
+      "output_current": 0.2596414551869879,
+      "duty_cycle": 1,
+      "converter_voltage": 4.945907873128958,
+      "converter_current": 0.05
+    },
+    {
+      "timestamp": "2026-02-25T18:00:46.192Z",
+      "moisture": 77.99199437558654,
+      "output_voltage": 0.2273371166316304,
+      "output_current": 0.26610499640774044,
+      "duty_cycle": 1,
+      "converter_voltage": 4.961999389496953,
+      "converter_current": 0.054440573318767616
+    },
+    {
+      "timestamp": "2026-02-25T18:00:48.208Z",
+      "moisture": 77.11056429817997,
+      "output_voltage": 0.22094949661396202,
+      "output_current": 0.2638055403248671,
+      "duty_cycle": 1,
+      "converter_voltage": 4.991982827907171,
+      "converter_current": 0.0642002372229562
+    },
+    {
+      "timestamp": "2026-02-25T18:00:50.192Z",
+      "moisture": 76.58794944049818,
+      "output_voltage": 0.2689772420864985,
+      "output_current": 0.25941162277697705,
+      "duty_cycle": 1,
+      "converter_voltage": 5.048445228994198,
+      "converter_current": 0.06993423648956175
+    },
+    {
+      "timestamp": "2026-02-25T18:00:52.211Z",
+      "moisture": 78.489093191902,
+      "output_voltage": 0.3079828875620043,
+      "output_current": 0.27814840166083865,
+      "duty_cycle": 1,
+      "converter_voltage": 5.092797846622113,
+      "converter_current": 0.08045334147481734
+    },
+    {
+      "timestamp": "2026-02-25T18:00:54.196Z",
+      "moisture": 78.84721860409404,
+      "output_voltage": 0.34702672722904915,
+      "output_current": 0.2543391383583425,
+      "duty_cycle": 1,
+      "converter_voltage": 5.0478835426858355,
+      "converter_current": 0.0675646965225703
+    },
+    {
+      "timestamp": "2026-02-25T18:00:56.212Z",
+      "moisture": 76.51040101329629,
+      "output_voltage": 0.36512324220896863,
+      "output_current": 0.23410396789765361,
+      "duty_cycle": 1,
+      "converter_voltage": 5.0280327340440625,
+      "converter_current": 0.07340141951712147
+    },
+    {
+      "timestamp": "2026-02-25T18:00:58.199Z",
+      "moisture": 76.68764174643728,
+      "output_voltage": 0.34437634529555483,
+      "output_current": 0.25714622535853016,
+      "duty_cycle": 1,
+      "converter_voltage": 4.900400084219979,
+      "converter_current": 0.0835441647991712
+    },
+    {
+      "timestamp": "2026-02-25T18:01:00.196Z",
+      "moisture": 77.88313950892889,
+      "output_voltage": 0.3335076059394873,
+      "output_current": 0.2636012621719148,
+      "duty_cycle": 1,
+      "converter_voltage": 4.923424574067053,
+      "converter_current": 0.07066954966499389
+    },
+    {
+      "timestamp": "2026-02-25T18:01:02.200Z",
+      "moisture": 77.14712903742625,
+      "output_voltage": 0.2891725419710813,
+      "output_current": 0.26543955802569186,
+      "duty_cycle": 1,
+      "converter_voltage": 4.998718094238707,
+      "converter_current": 0.07474162336609662
+    },
+    {
+      "timestamp": "2026-02-25T18:01:46.203Z",
+      "moisture": 76.97041537076406,
+      "output_voltage": 0.26744497537190703,
+      "output_current": 0.2893216238516889,
+      "duty_cycle": 1,
+      "converter_voltage": 5.086711391514068,
+      "converter_current": 0.08591946763878153
+    },
+    {
+      "timestamp": "2026-02-25T18:02:46.214Z",
+      "moisture": 74.927052605647,
+      "output_voltage": 0.2722828372330588,
+      "output_current": 0.2701013284564459,
+      "duty_cycle": 1,
+      "converter_voltage": 5.0062151929370104,
+      "converter_current": 0.0917630360980717
+    },
+    {
+      "timestamp": "2026-02-25T18:03:46.196Z",
+      "moisture": 77.21348306144661,
+      "output_voltage": 0.29726173696757546,
+      "output_current": 0.29111037209425705,
+      "duty_cycle": 1,
+      "converter_voltage": 4.993669298619885,
+      "converter_current": 0.10519013663683514
+    },
+    {
+      "timestamp": "2026-02-25T18:04:46.197Z",
+      "moisture": 77.42103898840325,
+      "output_voltage": 0.29487570351842735,
+      "output_current": 0.3139034328208658,
+      "duty_cycle": 1,
+      "converter_voltage": 4.9140776544182385,
+      "converter_current": 0.10188468424749267
+    },
+    {
+      "timestamp": "2026-02-25T18:05:46.189Z",
+      "moisture": 75.23232990410747,
+      "output_voltage": 0.2707102660594415,
+      "output_current": 0.3175450910847941,
+      "duty_cycle": 1,
+      "converter_voltage": 5.015849096030716,
+      "converter_current": 0.09065376423594099
+    },
+    {
+      "timestamp": "2026-02-25T18:06:46.191Z",
+      "moisture": 73.79217827725256,
+      "output_voltage": 0.294832726789236,
+      "output_current": 0.3337830553942342,
+      "duty_cycle": 1,
+      "converter_voltage": 5.001123712917447,
+      "converter_current": 0.10055498690895644
+    },
+    {
+      "timestamp": "2026-02-25T18:07:46.205Z",
+      "moisture": 74.64820110935305,
+      "output_voltage": 0.2965300761487441,
+      "output_current": 0.31981786053451433,
+      "duty_cycle": 1,
+      "converter_voltage": 5.070846996319846,
+      "converter_current": 0.10282742392413252
+    },
+    {
+      "timestamp": "2026-02-25T18:08:46.193Z",
+      "moisture": 75.21369590479235,
+      "output_voltage": 0.27689624963663145,
+      "output_current": 0.33958913966013515,
+      "duty_cycle": 1,
+      "converter_voltage": 4.914229553443403,
+      "converter_current": 0.10309276756011507
+    }
+  ]
+}
